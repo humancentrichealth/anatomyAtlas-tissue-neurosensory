@@ -1,0 +1,9 @@
+{
+  "job": "TISSUE-NEUROSENSORY",
+  "assetId": "urn:qualia:anatomy:medical-atlas:tissue:adult-reference:adult-retinal-foveal-ten-layer-column-cochlear-organ-of-corti-scala-media-tectorial-hair-cells-and-blood-brain-barrier-myelinated-node-of-ranvier-skl2:r3",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Three physically separate teaching preparations demonstrate parafoveal lamination and foveolar displacement, the cochlear organ of Corti and three scalae, and a myelinated node with a separately registered brain-capillary barrier chart.",
+  "openScope": "These native sections use enlarged, independent display charts with different biological scale factors. Histological proportions, individual cell counts and clinical site registration remain open. The cochlear tunnel contains modeled cortilymph. Scala vestibuli and scala tympani contain modeled perilymph. Scala media contains modeled endolymph. Finite local field checks do not adjudicate longitudinal or helicotrema communications. The periaxonal field is distinct from the apposed retinal photoreceptor matrix and the blood lumen. The retinal teaching separation is a same-coordinate subtraction in occupied tissue, not an in-vivo open space. Joint ranges exercise a relative basilar and tectorial kinematic demonstration. Human acoustic response, transport across the blood-brain barrier and physiological flow remain open.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3"
+}

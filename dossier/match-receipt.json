@@ -1,0 +1,2541 @@
+{
+  "schema": "grok.anatomy-match/v1",
+  "write_root": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3",
+  "handoff_bytes": 71233,
+  "handoff_sha256": "6f3b98b90866973dae681e5dca8cf6e45723bb2b8109a017d1f882e16c66bd16",
+  "checked_at": "2026-11-30T09:14:46.461512+00:00",
+  "claimed": [
+    {
+      "path": "\\\\?\\C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-typed-apposed\\adult-retinal-foveal-ten-layer-column-cochlear-organ-of-corti-scala-media-tectorial-hair-cells-and-blood-brain-barrier-myelinated-node-of-ranvier-skl2.10d",
+      "bytes": 1208704,
+      "sha256": "0d3ea5a600a1fd51480783d7bbb39fbc97579ac788a0bda584399c0521e5ce7e",
+      "claimed": "0d3ea5a600a1fd51480783d7bbb39fbc97579ac788a0bda584399c0521e5ce7e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave59\\dig-enteric-wall-r2\\author.py",
+      "bytes": 69094,
+      "sha256": "6730412695aa7654062e69a7164cc4980c51338a4cfcbbc7d1333dc970e8ff58",
+      "claimed": "6730412695aa7654062e69a7164cc4980c51338a4cfcbbc7d1333dc970e8ff58"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\tissue-neurosensory-retina-r2\\author.py",
+      "bytes": 77328,
+      "sha256": "5e819c374fe5d88febe1809902226cad988f422fd2506a80b14f875d8e53c96a",
+      "claimed": "5e819c374fe5d88febe1809902226cad988f422fd2506a80b14f875d8e53c96a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\apposed-evidence\\capillary-exact-native-cap-proof.json",
+      "bytes": 3307,
+      "sha256": "11cabd8d43c384a28e49d6e4021b88ab0a10322859a03f1e2ab6b4ca35f7e714",
+      "claimed": "11cabd8d43c384a28e49d6e4021b88ab0a10322859a03f1e2ab6b4ca35f7e714"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\apposed-evidence\\dissection-exact-native-cap-proof.json",
+      "bytes": 3330,
+      "sha256": "9efde662311ce8a3ff91b0252ebd65b918af4ac555382d199d146fd6b8f273e0",
+      "claimed": "9efde662311ce8a3ff91b0252ebd65b918af4ac555382d199d146fd6b8f273e0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\apposed-evidence\\intact-exact-native-cap-proof.json",
+      "bytes": 2287,
+      "sha256": "5a822b28eb0bed8653cc7b1ebf65ae4a113ad45f446075d80876e52f8b300ca7",
+      "claimed": "5a822b28eb0bed8653cc7b1ebf65ae4a113ad45f446075d80876e52f8b300ca7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\apposed-evidence\\media-exact-native-cap-proof.json",
+      "bytes": 4395,
+      "sha256": "9fcc9bcfd94e25573baa5caa11c706f781ecaa1ca4e9d94c57d876cc381971a2",
+      "claimed": "9fcc9bcfd94e25573baa5caa11c706f781ecaa1ca4e9d94c57d876cc381971a2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\apposed-evidence\\native-material-phase-and-motion-registration.json",
+      "bytes": 37755,
+      "sha256": "87b1cce1cb850915c62b8e833726f4e76233c83d0c15941ab2a2fbedc91ded3e",
+      "claimed": "87b1cce1cb850915c62b8e833726f4e76233c83d0c15941ab2a2fbedc91ded3e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\apposed-evidence\\periaxonal-exact-native-cap-proof.json",
+      "bytes": 3588,
+      "sha256": "2f79d1220be28233779eef0ffeab9541ce3ac9427651214854c72046a0821fcd",
+      "claimed": "2f79d1220be28233779eef0ffeab9541ce3ac9427651214854c72046a0821fcd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\apposed-evidence\\target-reviews.json",
+      "bytes": 10079,
+      "sha256": "7a89773715c9ac2a06eb025943ea23aa6135849d8ef9d4ba6e11ab320cef9556",
+      "claimed": "7a89773715c9ac2a06eb025943ea23aa6135849d8ef9d4ba6e11ab320cef9556"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\apposed-evidence\\tunnel-exact-native-cap-proof.json",
+      "bytes": 3297,
+      "sha256": "8e65c9471ecdf4690512846460780344ae6b48faa28ec6be0696ecb188e901a9",
+      "claimed": "8e65c9471ecdf4690512846460780344ae6b48faa28ec6be0696ecb188e901a9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\apposed-evidence\\tympani-exact-native-cap-proof.json",
+      "bytes": 3319,
+      "sha256": "bb73c8daedc6962bdce07c6a418d84c8a4ce274aa4e0bedfa097e58fe9edbe46",
+      "claimed": "bb73c8daedc6962bdce07c6a418d84c8a4ce274aa4e0bedfa097e58fe9edbe46"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\apposed-evidence\\vestibuli-exact-native-cap-proof.json",
+      "bytes": 3306,
+      "sha256": "4ed4418508ff0f126a64e90da4e85fc883e9c32d367108f7706e0c6a6774b138",
+      "claimed": "4ed4418508ff0f126a64e90da4e85fc883e9c32d367108f7706e0c6a6774b138"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\apposed-evidence\\whole-to-regional-aperture-registration.json",
+      "bytes": 7331,
+      "sha256": "9156226a3e7a602ab5f8f3d27687f6c7064fa90c98654fca19856b30a4ad09e1",
+      "claimed": "9156226a3e7a602ab5f8f3d27687f6c7064fa90c98654fca19856b30a4ad09e1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\apposed-native-inspection-views.json",
+      "bytes": 7054,
+      "sha256": "8fa843fb439c237ddf3c4521e210a1b53dc6a192e1063ccb005a57ca1f052b3c",
+      "claimed": "8fa843fb439c237ddf3c4521e210a1b53dc6a192e1063ccb005a57ca1f052b3c"
+    },
+    {
+      "path": "\\\\?\\C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\adult-retinal-foveal-ten-layer-column-cochlear-organ-of-corti-scala-media-tectorial-hair-cells-and-blood-brain-barrier-myelinated-node-of-ranvier-skl2-compile.log",
+      "bytes": 1328,
+      "sha256": "ec434279e43fe4ff09eaa7450673d0614c8d56e391b7fb6b484e9ea3a626219f",
+      "claimed": "ec434279e43fe4ff09eaa7450673d0614c8d56e391b7fb6b484e9ea3a626219f"
+    },
+    {
+      "path": "\\\\?\\C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\adult-retinal-foveal-ten-layer-column-cochlear-organ-of-corti-scala-media-tectorial-hair-cells-and-blood-brain-barrier-myelinated-node-of-ranvier-skl2.hmc",
+      "bytes": 34094131,
+      "sha256": "4f61819b7af89dfeed1b16ca92a49eff2ca207ac675eda1cccb702e32df3753f",
+      "claimed": "4f61819b7af89dfeed1b16ca92a49eff2ca207ac675eda1cccb702e32df3753f"
+    },
+    {
+      "path": "\\\\?\\C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\adult-retinal-foveal-ten-layer-column-cochlear-organ-of-corti-scala-media-tectorial-hair-cells-and-blood-brain-barrier-myelinated-node-of-ranvier-skl2.q42",
+      "bytes": 13043,
+      "sha256": "a07529ca9f02602a45a034ef67325c8a54cf29cf85ae58c6ff7aea5aee2820bf",
+      "claimed": "a07529ca9f02602a45a034ef67325c8a54cf29cf85ae58c6ff7aea5aee2820bf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\authorship.n3",
+      "bytes": 695,
+      "sha256": "0a6e3a5a6e066600f4293a11e42bf1a16c84bde27ee9bd506de08420ace46595",
+      "claimed": "0a6e3a5a6e066600f4293a11e42bf1a16c84bde27ee9bd506de08420ace46595"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\element-compile.log",
+      "bytes": 899,
+      "sha256": "6fbed3b1b6db59f383fbe7b962fa79cac18799b41d45cc91d921a012c0aa6d97",
+      "claimed": "6fbed3b1b6db59f383fbe7b962fa79cac18799b41d45cc91d921a012c0aa6d97"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\element.n3",
+      "bytes": 63185,
+      "sha256": "66ad4efbd64ae7f6ed3f7f7350b9639b98bb4160d3ba72850d3282fb00e28bf7",
+      "claimed": "66ad4efbd64ae7f6ed3f7f7350b9639b98bb4160d3ba72850d3282fb00e28bf7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\element.q42",
+      "bytes": 13043,
+      "sha256": "c8f48642c685cea7a12ce0f0df371b82bd6c11e18f2c43783f81c1e2b2fea35f",
+      "claimed": "c8f48642c685cea7a12ce0f0df371b82bd6c11e18f2c43783f81c1e2b2fea35f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\element.shacl.ttl",
+      "bytes": 731,
+      "sha256": "ae22312ce6486abb6c201917d821ed1ad86ea9b5b80745fbf1f181b1edbf6776",
+      "claimed": "ae22312ce6486abb6c201917d821ed1ad86ea9b5b80745fbf1f181b1edbf6776"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\element.shex",
+      "bytes": 260,
+      "sha256": "994970f96b61b3372b5a8b1571fd1795cdf09630be79b17c5fb2f911c1e81724",
+      "claimed": "994970f96b61b3372b5a8b1571fd1795cdf09630be79b17c5fb2f911c1e81724"
+    },
+    {
+      "path": "\\\\?\\C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\adult-retinal-foveal-ten-layer-column-cochlear-organ-of-corti-scala-media-tectorial-hair-cells-and-blood-brain-barrier-myelinated-node-of-ranvier-skl2.10d",
+      "bytes": 1208704,
+      "sha256": "0d3ea5a600a1fd51480783d7bbb39fbc97579ac788a0bda584399c0521e5ce7e",
+      "claimed": "0d3ea5a600a1fd51480783d7bbb39fbc97579ac788a0bda584399c0521e5ce7e"
+    },
+    {
+      "path": "\\\\?\\C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\adult-retinal-foveal-ten-layer-column-cochlear-organ-of-corti-scala-media-tectorial-hair-cells-and-blood-brain-barrier-myelinated-node-of-ranvier-skl2.q42",
+      "bytes": 13043,
+      "sha256": "a07529ca9f02602a45a034ef67325c8a54cf29cf85ae58c6ff7aea5aee2820bf",
+      "claimed": "a07529ca9f02602a45a034ef67325c8a54cf29cf85ae58c6ff7aea5aee2820bf"
+    },
+    {
+      "path": "\\\\?\\C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\adult-retinal-foveal-ten-layer-column-cochlear-organ-of-corti-scala-media-tectorial-hair-cells-and-blood-brain-barrier-myelinated-node-of-ranvier-skl2.sdfb",
+      "bytes": 222400,
+      "sha256": "c7f1cf1ac807d9ca85a17adcf998957c6685dfda95a5cc6fd829a60eb2a08c8c",
+      "claimed": "c7f1cf1ac807d9ca85a17adcf998957c6685dfda95a5cc6fd829a60eb2a08c8c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\authoring\\capillary.vibe",
+      "bytes": 35858,
+      "sha256": "4eb00aff2b54df8785869c85ff27bcb6a1ac422aac64f2b25179eede8568b92b",
+      "claimed": "4eb00aff2b54df8785869c85ff27bcb6a1ac422aac64f2b25179eede8568b92b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\authoring\\dissection.vibe",
+      "bytes": 157808,
+      "sha256": "16b57657cb684bab720f5f2cb5bfe87da528f3ec68c5b5ba9a9c6253eefbbf8f",
+      "claimed": "16b57657cb684bab720f5f2cb5bfe87da528f3ec68c5b5ba9a9c6253eefbbf8f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\authoring\\finish.py",
+      "bytes": 11903,
+      "sha256": "f56f09c7c84128185e36bcdbc390f63125a97af243815ecda8f1ab8f1b6e6887",
+      "claimed": "f56f09c7c84128185e36bcdbc390f63125a97af243815ecda8f1ab8f1b6e6887"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\authoring\\geometry.py",
+      "bytes": 21261,
+      "sha256": "b46b05a3f0da16fca7adc1dc861c20c85b9a4be85c2921b1200c8718953ef580",
+      "claimed": "b46b05a3f0da16fca7adc1dc861c20c85b9a4be85c2921b1200c8718953ef580"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\authoring\\inspection.py",
+      "bytes": 5570,
+      "sha256": "eeb2312abe96921ce32203ef5998750009e917aa066283e7d6b2d72cf88a3170",
+      "claimed": "eeb2312abe96921ce32203ef5998750009e917aa066283e7d6b2d72cf88a3170"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\authoring\\intact.vibe",
+      "bytes": 76520,
+      "sha256": "9738b1e11c73f0cb0f38b3327da084162cd312348dbfa26e719a968014625af7",
+      "claimed": "9738b1e11c73f0cb0f38b3327da084162cd312348dbfa26e719a968014625af7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\authoring\\media.vibe",
+      "bytes": 215207,
+      "sha256": "f099ae778d49e10bfd99b6cc79406b5e55af3c7d8aebff1097929882e4282937",
+      "claimed": "f099ae778d49e10bfd99b6cc79406b5e55af3c7d8aebff1097929882e4282937"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\authoring\\native-cuts.vibe",
+      "bytes": 3383,
+      "sha256": "8e697b1c245d58e63df200b0f89c4345cb09c046ea6b1348f4c3c02c6c751c4a",
+      "claimed": "8e697b1c245d58e63df200b0f89c4345cb09c046ea6b1348f4c3c02c6c751c4a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\authoring\\native_cap_replay.py",
+      "bytes": 7322,
+      "sha256": "4c767bf3357c8fdbf11942bed9c064333aca7cd78f9136c849be0e68e362a68e",
+      "claimed": "4c767bf3357c8fdbf11942bed9c064333aca7cd78f9136c849be0e68e362a68e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\authoring\\periaxonal.vibe",
+      "bytes": 143136,
+      "sha256": "43fd02dcc7a8b618de2ce30ca8d7c8c058ff7951cd4108e376ac27f2bb6ae36d",
+      "claimed": "43fd02dcc7a8b618de2ce30ca8d7c8c058ff7951cd4108e376ac27f2bb6ae36d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\authoring\\primary.vibe",
+      "bytes": 1266961,
+      "sha256": "9ef76d5ff2d0b3cf21de5497338116e01a855673ef0985b90d13cc7421c2af16",
+      "claimed": "9ef76d5ff2d0b3cf21de5497338116e01a855673ef0985b90d13cc7421c2af16"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\authoring\\semantics.py",
+      "bytes": 10868,
+      "sha256": "ff05fbf992518684007375f4879765d72a6b832f3ec3371a92dc6ba70620266c",
+      "claimed": "ff05fbf992518684007375f4879765d72a6b832f3ec3371a92dc6ba70620266c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\authoring\\tunnel.vibe",
+      "bytes": 36538,
+      "sha256": "a06550b20f55db682a6f33bd182a68154b7833f03a3afd2b1f6bcdd2e38938d5",
+      "claimed": "a06550b20f55db682a6f33bd182a68154b7833f03a3afd2b1f6bcdd2e38938d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\authoring\\tympani.vibe",
+      "bytes": 35713,
+      "sha256": "b34243cc54a068c2ac60d7694ba756b3ebe45e04c7a31fc89df6e59ffa6d22eb",
+      "claimed": "b34243cc54a068c2ac60d7694ba756b3ebe45e04c7a31fc89df6e59ffa6d22eb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\authoring\\verify_native.py",
+      "bytes": 14719,
+      "sha256": "5e65cd554d65a9d332572a2a45717bbba0958759d7d1b94db38643f30cbbdbd7",
+      "claimed": "5e65cd554d65a9d332572a2a45717bbba0958759d7d1b94db38643f30cbbdbd7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\authoring\\vestibuli.vibe",
+      "bytes": 35212,
+      "sha256": "243f648bd048a840be6d7db940f5fbba29cdb5d26af713a7d5e1ceb475beba38",
+      "claimed": "243f648bd048a840be6d7db940f5fbba29cdb5d26af713a7d5e1ceb475beba38"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\authorship.n3",
+      "bytes": 695,
+      "sha256": "0a6e3a5a6e066600f4293a11e42bf1a16c84bde27ee9bd506de08420ace46595",
+      "claimed": "0a6e3a5a6e066600f4293a11e42bf1a16c84bde27ee9bd506de08420ace46595"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\controls\\coronal-organ-of-corti-three-scalae-and-tunnel.json",
+      "bytes": 1469,
+      "sha256": "dde314efec784fe0f498b25aad09668602cd8419cd24fcc02621c87fcb384340",
+      "claimed": "dde314efec784fe0f498b25aad09668602cd8419cd24fcc02621c87fcb384340"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\controls\\sagittal-ten-layer-retinal-foveal-column.json",
+      "bytes": 1087,
+      "sha256": "38d8b6c979bbd85a5111414c72752948156bf9e699bc64a6adeb4c8c999ed11c",
+      "claimed": "38d8b6c979bbd85a5111414c72752948156bf9e699bc64a6adeb4c8c999ed11c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\controls\\transverse-node-of-ranvier-and-bbb-capillary.json",
+      "bytes": 1090,
+      "sha256": "bd6cb19d9d85cc32422e356208cb5b2e7a55db087f966f47a46b916fc30f00da",
+      "claimed": "bd6cb19d9d85cc32422e356208cb5b2e7a55db087f966f47a46b916fc30f00da"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\element.n3",
+      "bytes": 63185,
+      "sha256": "66ad4efbd64ae7f6ed3f7f7350b9639b98bb4160d3ba72850d3282fb00e28bf7",
+      "claimed": "66ad4efbd64ae7f6ed3f7f7350b9639b98bb4160d3ba72850d3282fb00e28bf7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\element.q42",
+      "bytes": 13043,
+      "sha256": "c8f48642c685cea7a12ce0f0df371b82bd6c11e18f2c43783f81c1e2b2fea35f",
+      "claimed": "c8f48642c685cea7a12ce0f0df371b82bd6c11e18f2c43783f81c1e2b2fea35f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\element.shacl.ttl",
+      "bytes": 731,
+      "sha256": "ae22312ce6486abb6c201917d821ed1ad86ea9b5b80745fbf1f181b1edbf6776",
+      "claimed": "ae22312ce6486abb6c201917d821ed1ad86ea9b5b80745fbf1f181b1edbf6776"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\element.shex",
+      "bytes": 260,
+      "sha256": "994970f96b61b3372b5a8b1571fd1795cdf09630be79b17c5fb2f911c1e81724",
+      "claimed": "994970f96b61b3372b5a8b1571fd1795cdf09630be79b17c5fb2f911c1e81724"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\manifest.q42.yaml",
+      "bytes": 945,
+      "sha256": "082cdfd0971dc457a469acf565136b8578c9606e63260672e545179dfb0dc23a",
+      "claimed": "082cdfd0971dc457a469acf565136b8578c9606e63260672e545179dfb0dc23a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\native-model-validation.json",
+      "bytes": 5528,
+      "sha256": "c719c4c1a605515704aa2a30aface12fc63e7b371cef9f3e0477cee9105a8cd1",
+      "claimed": "c719c4c1a605515704aa2a30aface12fc63e7b371cef9f3e0477cee9105a8cd1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\ontology-exact-label-readback.json",
+      "bytes": 12239,
+      "sha256": "d2c1601ae88a47715357be11a759db723b107496cbeb293d3864b9cd422564ec",
+      "claimed": "d2c1601ae88a47715357be11a759db723b107496cbeb293d3864b9cd422564ec"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\opened-inspections\\bbb-node\\bbb-node-native-open-inspection.10d",
+      "bytes": 190400,
+      "sha256": "d37b4f7fd1b34464a64a41ff764579fe03198519dd7a249270b471d6fa873dec",
+      "claimed": "d37b4f7fd1b34464a64a41ff764579fe03198519dd7a249270b471d6fa873dec"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\opened-inspections\\bbb-node\\front-view-assumed.png",
+      "bytes": 225138,
+      "sha256": "f63624302d8d2aad77651ab856ab3764eb0c4c5c00137e519a0600b0489c0428",
+      "claimed": "f63624302d8d2aad77651ab856ab3764eb0c4c5c00137e519a0600b0489c0428"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\opened-inspections\\bbb-node\\review-receipt.json",
+      "bytes": 3754,
+      "sha256": "a5209131937d5ac0b187f42b59ea0cd107a6c89d321c6a82adeec84bebcac454",
+      "claimed": "a5209131937d5ac0b187f42b59ea0cd107a6c89d321c6a82adeec84bebcac454"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\opened-inspections\\bbb-node\\side-view-assumed.png",
+      "bytes": 233396,
+      "sha256": "8bfb88bad0fe3872daa9261f834772419d63deb2f6ce66459f8d3d20b68ebbe4",
+      "claimed": "8bfb88bad0fe3872daa9261f834772419d63deb2f6ce66459f8d3d20b68ebbe4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\opened-inspections\\bbb-node\\source.vibe",
+      "bytes": 296497,
+      "sha256": "9927e720dbe2d88df1468970ae74053ded7844dce0f09b3c3abf4532cf944f90",
+      "claimed": "9927e720dbe2d88df1468970ae74053ded7844dce0f09b3c3abf4532cf944f90"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\opened-inspections\\bbb-node\\three-quarter-view-assumed.png",
+      "bytes": 263767,
+      "sha256": "e21ac8d62d683f6ecc86ff981d68d7a0f2875f7abccd09bbf75971ca5a625e9a",
+      "claimed": "e21ac8d62d683f6ecc86ff981d68d7a0f2875f7abccd09bbf75971ca5a625e9a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\opened-inspections\\corti\\corti-native-open-inspection.10d",
+      "bytes": 152768,
+      "sha256": "38d38a9a42d1f6fbfd17b3a99ccec8eba7b387480194e84491a8479324982a94",
+      "claimed": "38d38a9a42d1f6fbfd17b3a99ccec8eba7b387480194e84491a8479324982a94"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\opened-inspections\\corti\\front-view-assumed.png",
+      "bytes": 488341,
+      "sha256": "cc4e01d7acd616474ede8e66eddefa8a4ef9fe6223897f1d7954c3a434a9ff10",
+      "claimed": "cc4e01d7acd616474ede8e66eddefa8a4ef9fe6223897f1d7954c3a434a9ff10"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\opened-inspections\\corti\\review-receipt.json",
+      "bytes": 3752,
+      "sha256": "5887533418ae2eb64e20d3f42941b3036c49c91207410fa7852d195d1f5d94d7",
+      "claimed": "5887533418ae2eb64e20d3f42941b3036c49c91207410fa7852d195d1f5d94d7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\opened-inspections\\corti\\side-view-assumed.png",
+      "bytes": 182793,
+      "sha256": "da3fb452d0d2a0481ca6c045d599a73a44b47260ddfd0f15035d85d879b44421",
+      "claimed": "da3fb452d0d2a0481ca6c045d599a73a44b47260ddfd0f15035d85d879b44421"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\opened-inspections\\corti\\source.vibe",
+      "bytes": 273446,
+      "sha256": "b656394838a76b2a6d5fae3bb5e406e81c45c9cbddff909f0ce90b58b78b52b7",
+      "claimed": "b656394838a76b2a6d5fae3bb5e406e81c45c9cbddff909f0ce90b58b78b52b7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\opened-inspections\\corti\\three-quarter-view-assumed.png",
+      "bytes": 372923,
+      "sha256": "8b696d8355b0227832ff43dfd1d916271a877f906cfac12d16808c7158fbac47",
+      "claimed": "8b696d8355b0227832ff43dfd1d916271a877f906cfac12d16808c7158fbac47"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\opened-inspections\\retina\\front-view-assumed.png",
+      "bytes": 357556,
+      "sha256": "a7eba5145a89098dadd6acff4a4856fb43245f30cc4ae6e7511126975a3931c1",
+      "claimed": "a7eba5145a89098dadd6acff4a4856fb43245f30cc4ae6e7511126975a3931c1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\opened-inspections\\retina\\retina-native-open-inspection.10d",
+      "bytes": 525248,
+      "sha256": "fad96bfcbf3ebba611fa72d73093d7001cf9f6af1bcc18bf5075242649fe3da3",
+      "claimed": "fad96bfcbf3ebba611fa72d73093d7001cf9f6af1bcc18bf5075242649fe3da3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\opened-inspections\\retina\\review-receipt.json",
+      "bytes": 3776,
+      "sha256": "9b459150ea85c0f688eee65e976744bac64adda9a5b20edc5e950a14003fd433",
+      "claimed": "9b459150ea85c0f688eee65e976744bac64adda9a5b20edc5e950a14003fd433"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\opened-inspections\\retina\\side-view-assumed.png",
+      "bytes": 319611,
+      "sha256": "be0a002cc84f647cbd7a64ec9c8ebbfa0846eeb58cc8cce5a4c9a0015266c43b",
+      "claimed": "be0a002cc84f647cbd7a64ec9c8ebbfa0846eeb58cc8cce5a4c9a0015266c43b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\opened-inspections\\retina\\source.vibe",
+      "bytes": 979582,
+      "sha256": "7b7728bff82656c41f787a38f30166c5027c7c2ec1ba044e70d8b1857962f8a5",
+      "claimed": "7b7728bff82656c41f787a38f30166c5027c7c2ec1ba044e70d8b1857962f8a5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\opened-inspections\\retina\\three-quarter-view-assumed.png",
+      "bytes": 509810,
+      "sha256": "07c8d90313d26565bb35022b85c73736f2af8367515bb9d8e7a3a736e0dc4639",
+      "claimed": "07c8d90313d26565bb35022b85c73736f2af8367515bb9d8e7a3a736e0dc4639"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\regional-fields\\capillary-section-source.10d",
+      "bytes": 262208,
+      "sha256": "cc612c74cbcd2d2c2581c5251f8f7d0f20f3b94fdf05685a333fa9a24858a898",
+      "claimed": "cc612c74cbcd2d2c2581c5251f8f7d0f20f3b94fdf05685a333fa9a24858a898"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\regional-fields\\capillary.sdfb",
+      "bytes": 239680,
+      "sha256": "ffd7c9d625fd3eb70854c041a314cb7976da992aaef6d9c3a7bc9fb70fdb5733",
+      "claimed": "ffd7c9d625fd3eb70854c041a314cb7976da992aaef6d9c3a7bc9fb70fdb5733"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\regional-fields\\dissection-section-source.10d",
+      "bytes": 656512,
+      "sha256": "54cbd999a5db120384fa65ba443bca5dcc21490d1eb0be8e36411be29188b928",
+      "claimed": "54cbd999a5db120384fa65ba443bca5dcc21490d1eb0be8e36411be29188b928"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\regional-fields\\dissection.sdfb",
+      "bytes": 580672,
+      "sha256": "37ca112216e54a6865dd2f6da9f77979aa569d02cd3e16f8e57e43d709bc32ad",
+      "claimed": "37ca112216e54a6865dd2f6da9f77979aa569d02cd3e16f8e57e43d709bc32ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\regional-fields\\intact-section-source.10d",
+      "bytes": 619648,
+      "sha256": "d34956582b69f6adb123eb2fe7abd40ddf258ad54d05e63832087228d53825fe",
+      "claimed": "d34956582b69f6adb123eb2fe7abd40ddf258ad54d05e63832087228d53825fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\regional-fields\\intact.sdfb",
+      "bytes": 580672,
+      "sha256": "ae08bcb8c8bdfd0dede842c44d204bfded1fe864fa0b9e96591b021f2b1e3daa",
+      "claimed": "ae08bcb8c8bdfd0dede842c44d204bfded1fe864fa0b9e96591b021f2b1e3daa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\regional-fields\\media-section-source.10d",
+      "bytes": 585792,
+      "sha256": "13c18f2e4eb5b298f05a5e9c74e38d1b4a1756ea570c082b6bf5da65a04dadbe",
+      "claimed": "13c18f2e4eb5b298f05a5e9c74e38d1b4a1756ea570c082b6bf5da65a04dadbe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\regional-fields\\media.sdfb",
+      "bytes": 470080,
+      "sha256": "652a4d0b08e0d6ad5bc11dcb0166d3b43664bf3af8eef372c8f77120be549456",
+      "claimed": "652a4d0b08e0d6ad5bc11dcb0166d3b43664bf3af8eef372c8f77120be549456"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\regional-fields\\periaxonal-section-source.10d",
+      "bytes": 350784,
+      "sha256": "6eb08afa9f29020e2dc6578cc141cc648aeb4bbc3aea6d3f49a6b336a0e4066f",
+      "claimed": "6eb08afa9f29020e2dc6578cc141cc648aeb4bbc3aea6d3f49a6b336a0e4066f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\regional-fields\\periaxonal.sdfb",
+      "bytes": 246592,
+      "sha256": "7a7b865b3313505326b5cbd00ede6129151064b774182b1bd562c1be20d8a1b2",
+      "claimed": "7a7b865b3313505326b5cbd00ede6129151064b774182b1bd562c1be20d8a1b2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\regional-fields\\tunnel-section-source.10d",
+      "bytes": 572288,
+      "sha256": "a8960a166d901aef4cf87c2cb7da2b988a788132d109946b06464c8a2ff12958",
+      "claimed": "a8960a166d901aef4cf87c2cb7da2b988a788132d109946b06464c8a2ff12958"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\regional-fields\\tunnel.sdfb",
+      "bytes": 543808,
+      "sha256": "4a23867f0253f68694522ded6021a60713e8e9092a68a1aa317fcd688c1fd21a",
+      "claimed": "4a23867f0253f68694522ded6021a60713e8e9092a68a1aa317fcd688c1fd21a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\regional-fields\\tympani-section-source.10d",
+      "bytes": 548992,
+      "sha256": "582feb8d05db924acda4c7d8584205e923ab21e7729b93c9b5b9e6d08b6ddf68",
+      "claimed": "582feb8d05db924acda4c7d8584205e923ab21e7729b93c9b5b9e6d08b6ddf68"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\regional-fields\\tympani.sdfb",
+      "bytes": 520768,
+      "sha256": "eaf2feef896a872bbe9bf5fcd9b54c54eff6b8743eb96fbee4703b724125c847",
+      "claimed": "eaf2feef896a872bbe9bf5fcd9b54c54eff6b8743eb96fbee4703b724125c847"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\regional-fields\\vestibuli-section-source.10d",
+      "bytes": 461376,
+      "sha256": "db0b9753d500b913d24b26be94c873bb7da14603afe9aeedf82ed2579a3c1bf9",
+      "claimed": "db0b9753d500b913d24b26be94c873bb7da14603afe9aeedf82ed2579a3c1bf9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\regional-fields\\vestibuli.sdfb",
+      "bytes": 433216,
+      "sha256": "fc0277288a63854acfee62975893bcb9184094a60ec98bd5acb4039d0e95a4b2",
+      "claimed": "fc0277288a63854acfee62975893bcb9184094a60ec98bd5acb4039d0e95a4b2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\review\\apposed-native-inspection-views.json",
+      "bytes": 7054,
+      "sha256": "8fa843fb439c237ddf3c4521e210a1b53dc6a192e1063ccb005a57ca1f052b3c",
+      "claimed": "8fa843fb439c237ddf3c4521e210a1b53dc6a192e1063ccb005a57ca1f052b3c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\review\\capillary-exact-native-cap-proof.json",
+      "bytes": 3307,
+      "sha256": "11cabd8d43c384a28e49d6e4021b88ab0a10322859a03f1e2ab6b4ca35f7e714",
+      "claimed": "11cabd8d43c384a28e49d6e4021b88ab0a10322859a03f1e2ab6b4ca35f7e714"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\review\\dissection-exact-native-cap-proof.json",
+      "bytes": 3330,
+      "sha256": "9efde662311ce8a3ff91b0252ebd65b918af4ac555382d199d146fd6b8f273e0",
+      "claimed": "9efde662311ce8a3ff91b0252ebd65b918af4ac555382d199d146fd6b8f273e0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\review\\intact-exact-native-cap-proof.json",
+      "bytes": 2287,
+      "sha256": "5a822b28eb0bed8653cc7b1ebf65ae4a113ad45f446075d80876e52f8b300ca7",
+      "claimed": "5a822b28eb0bed8653cc7b1ebf65ae4a113ad45f446075d80876e52f8b300ca7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\review\\media-exact-native-cap-proof.json",
+      "bytes": 4395,
+      "sha256": "9fcc9bcfd94e25573baa5caa11c706f781ecaa1ca4e9d94c57d876cc381971a2",
+      "claimed": "9fcc9bcfd94e25573baa5caa11c706f781ecaa1ca4e9d94c57d876cc381971a2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\review\\native-material-phase-and-motion-registration.json",
+      "bytes": 37755,
+      "sha256": "87b1cce1cb850915c62b8e833726f4e76233c83d0c15941ab2a2fbedc91ded3e",
+      "claimed": "87b1cce1cb850915c62b8e833726f4e76233c83d0c15941ab2a2fbedc91ded3e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\review\\periaxonal-exact-native-cap-proof.json",
+      "bytes": 3588,
+      "sha256": "2f79d1220be28233779eef0ffeab9541ce3ac9427651214854c72046a0821fcd",
+      "claimed": "2f79d1220be28233779eef0ffeab9541ce3ac9427651214854c72046a0821fcd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\review\\target-reviews.json",
+      "bytes": 10079,
+      "sha256": "7a89773715c9ac2a06eb025943ea23aa6135849d8ef9d4ba6e11ab320cef9556",
+      "claimed": "7a89773715c9ac2a06eb025943ea23aa6135849d8ef9d4ba6e11ab320cef9556"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\review\\tunnel-exact-native-cap-proof.json",
+      "bytes": 3297,
+      "sha256": "8e65c9471ecdf4690512846460780344ae6b48faa28ec6be0696ecb188e901a9",
+      "claimed": "8e65c9471ecdf4690512846460780344ae6b48faa28ec6be0696ecb188e901a9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\review\\tympani-exact-native-cap-proof.json",
+      "bytes": 3319,
+      "sha256": "bb73c8daedc6962bdce07c6a418d84c8a4ce274aa4e0bedfa097e58fe9edbe46",
+      "claimed": "bb73c8daedc6962bdce07c6a418d84c8a4ce274aa4e0bedfa097e58fe9edbe46"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\review\\vestibuli-exact-native-cap-proof.json",
+      "bytes": 3306,
+      "sha256": "4ed4418508ff0f126a64e90da4e85fc883e9c32d367108f7706e0c6a6774b138",
+      "claimed": "4ed4418508ff0f126a64e90da4e85fc883e9c32d367108f7706e0c6a6774b138"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\review\\whole-to-regional-aperture-registration.json",
+      "bytes": 7331,
+      "sha256": "9156226a3e7a602ab5f8f3d27687f6c7064fa90c98654fca19856b30a4ad09e1",
+      "claimed": "9156226a3e7a602ab5f8f3d27687f6c7064fa90c98654fca19856b30a4ad09e1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\sections\\coronal-scala-media-endolymph.json",
+      "bytes": 1475,
+      "sha256": "0a235146af679a89a336c0c9977248cdae65dffbc52c593d7e2c06c46662218d",
+      "claimed": "0a235146af679a89a336c0c9977248cdae65dffbc52c593d7e2c06c46662218d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\sections\\coronal-scala-tympani-perilymph.json",
+      "bytes": 1486,
+      "sha256": "fae7e8e291f25dca1c0185660e59dd5dfdfee2f517f8b84f48d3b3e576c62e86",
+      "claimed": "fae7e8e291f25dca1c0185660e59dd5dfdfee2f517f8b84f48d3b3e576c62e86"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\sections\\coronal-scala-vestibuli-perilymph.json",
+      "bytes": 1455,
+      "sha256": "2408ca0dcda180d1a73d04b4ad7b99163fa35fa9491fcc10a74cbe0333b08709",
+      "claimed": "2408ca0dcda180d1a73d04b4ad7b99163fa35fa9491fcc10a74cbe0333b08709"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\sections\\coronal-tunnel-of-corti-cortilymph.json",
+      "bytes": 1456,
+      "sha256": "49f8e83360135a7df63d3ed33fa81f673963b993a844da8d7b256efc97fc1613",
+      "claimed": "49f8e83360135a7df63d3ed33fa81f673963b993a844da8d7b256efc97fc1613"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\sections\\sagittal-intact-apposed-retinal-filling.json",
+      "bytes": 1092,
+      "sha256": "544dd7c318e35d7d135247dc37be783a4e135eba349ea0b10ea323908769c06a",
+      "claimed": "544dd7c318e35d7d135247dc37be783a4e135eba349ea0b10ea323908769c06a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\sections\\sagittal-retina-rpe-teaching-separation.json",
+      "bytes": 1472,
+      "sha256": "de1fe379b07e2d10c4ce70fc88d76c85d1470ad859bf6cd1e790eec76894256f",
+      "claimed": "de1fe379b07e2d10c4ce70fc88d76c85d1470ad859bf6cd1e790eec76894256f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\sections\\transverse-bbb-endothelial-capillary-blood.json",
+      "bytes": 1458,
+      "sha256": "c198d0509e1cc55e7e7c8bf35c082914a5b18d7f1286d9c012751e70c1d72cd6",
+      "claimed": "c198d0509e1cc55e7e7c8bf35c082914a5b18d7f1286d9c012751e70c1d72cd6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\sections\\transverse-internodal-periaxonal-cleft.json",
+      "bytes": 1477,
+      "sha256": "194165751d48495f97d1b36e4272e1fe593ee29cb6f8b531d25488c7425d4fbf",
+      "claimed": "194165751d48495f97d1b36e4272e1fe593ee29cb6f8b531d25488c7425d4fbf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\semantic-native-parity.json",
+      "bytes": 2777,
+      "sha256": "e57c41ed0b66ebe2113e82e1a0147e85d49e1d586edaf19d67300754648e8093",
+      "claimed": "e57c41ed0b66ebe2113e82e1a0147e85d49e1d586edaf19d67300754648e8093"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\shacl-native-source-projection.n3",
+      "bytes": 3312,
+      "sha256": "9498708b733be31939d28334d58f471ff05c9d0dc09eb07ba8c38e84a6170311",
+      "claimed": "9498708b733be31939d28334d58f471ff05c9d0dc09eb07ba8c38e84a6170311"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\species.md",
+      "bytes": 273,
+      "sha256": "8b8133f678a44b5f70fb457710fccaf58887775b1ee800e2bf71530b4ddce036",
+      "claimed": "8b8133f678a44b5f70fb457710fccaf58887775b1ee800e2bf71530b4ddce036"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\manifest.q42.yaml",
+      "bytes": 945,
+      "sha256": "082cdfd0971dc457a469acf565136b8578c9606e63260672e545179dfb0dc23a",
+      "claimed": "082cdfd0971dc457a469acf565136b8578c9606e63260672e545179dfb0dc23a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\member-verification.json",
+      "bytes": 10981,
+      "sha256": "c7a8489534478bfb65b9ffacd29410a814445695c9da32c276e86abb5de68287",
+      "claimed": "c7a8489534478bfb65b9ffacd29410a814445695c9da32c276e86abb5de68287"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\model-validation.log",
+      "bytes": 22732,
+      "sha256": "c69d5b24d210a2c9985a3601bf9a1c0597788b7501df9a5fd1d113b61fb8ea38",
+      "claimed": "c69d5b24d210a2c9985a3601bf9a1c0597788b7501df9a5fd1d113b61fb8ea38"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\native-model-validation.json",
+      "bytes": 5528,
+      "sha256": "c719c4c1a605515704aa2a30aface12fc63e7b371cef9f3e0477cee9105a8cd1",
+      "claimed": "c719c4c1a605515704aa2a30aface12fc63e7b371cef9f3e0477cee9105a8cd1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\native-release-rights-verification.json",
+      "bytes": 390,
+      "sha256": "ab6a85ec830d27d45c0d0c4647b1f43bdd9484aae6566c5a4b9be89dae74945a",
+      "claimed": "ab6a85ec830d27d45c0d0c4647b1f43bdd9484aae6566c5a4b9be89dae74945a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\ontology-exact-label-readback.json",
+      "bytes": 12239,
+      "sha256": "d2c1601ae88a47715357be11a759db723b107496cbeb293d3864b9cd422564ec",
+      "claimed": "d2c1601ae88a47715357be11a759db723b107496cbeb293d3864b9cd422564ec"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\preview\\front-view-assumed.png",
+      "bytes": 239185,
+      "sha256": "b10e51bcec8a7e84b5c343100b59c73721d5c8b25fdc03e447955f497fe7a780",
+      "claimed": "b10e51bcec8a7e84b5c343100b59c73721d5c8b25fdc03e447955f497fe7a780"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\preview\\index.html",
+      "bytes": 1068058,
+      "sha256": "fb2e80feff2ce1ecd0de4ef2f6b4d7f2948fdaf0fe47b22df43564c1bbf0cccb",
+      "claimed": "fb2e80feff2ce1ecd0de4ef2f6b4d7f2948fdaf0fe47b22df43564c1bbf0cccb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\preview\\review-receipt.json",
+      "bytes": 4108,
+      "sha256": "c30a68e653a8a99d5351955805a4630305b8bcddec59960cd74969e472948cb7",
+      "claimed": "c30a68e653a8a99d5351955805a4630305b8bcddec59960cd74969e472948cb7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\preview\\side-view-assumed.png",
+      "bytes": 261607,
+      "sha256": "b3636284cf3fb10903e2711106d862607a45ddd7e34410b722e1d08eea7021a7",
+      "claimed": "b3636284cf3fb10903e2711106d862607a45ddd7e34410b722e1d08eea7021a7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\preview\\three-quarter-view-assumed.png",
+      "bytes": 282699,
+      "sha256": "1b691bb3ac2d9c44994d28aba8cc092f20d7839a250ebec447c22dabd37583b8",
+      "claimed": "1b691bb3ac2d9c44994d28aba8cc092f20d7839a250ebec447c22dabd37583b8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\preview.log",
+      "bytes": 142,
+      "sha256": "b39393230f635cf1764579815b60f78aa54affd52dd93e60044d100a037c88f1",
+      "claimed": "b39393230f635cf1764579815b60f78aa54affd52dd93e60044d100a037c88f1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\produce.log",
+      "bytes": 504,
+      "sha256": "f6d4ab10307b396f925559e8425b59c51f554d03aa417f564444318e99510c9d",
+      "claimed": "f6d4ab10307b396f925559e8425b59c51f554d03aa417f564444318e99510c9d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\reopen.log",
+      "bytes": 518,
+      "sha256": "9c465e64fdfa40b121b38af7e2f5d98d2ad2fb86eb463cd756d3230a684ecff2",
+      "claimed": "9c465e64fdfa40b121b38af7e2f5d98d2ad2fb86eb463cd756d3230a684ecff2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\semantic-native-parity.json",
+      "bytes": 2777,
+      "sha256": "e57c41ed0b66ebe2113e82e1a0147e85d49e1d586edaf19d67300754648e8093",
+      "claimed": "e57c41ed0b66ebe2113e82e1a0147e85d49e1d586edaf19d67300754648e8093"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\shacl-native-source-projection.n3",
+      "bytes": 3312,
+      "sha256": "9498708b733be31939d28334d58f471ff05c9d0dc09eb07ba8c38e84a6170311",
+      "claimed": "9498708b733be31939d28334d58f471ff05c9d0dc09eb07ba8c38e84a6170311"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\source.vibe",
+      "bytes": 7609,
+      "sha256": "3487ff2511be213aa1573e09a2fe20c575bb5679e29749eed83dc99b850e0f6b",
+      "claimed": "3487ff2511be213aa1573e09a2fe20c575bb5679e29749eed83dc99b850e0f6b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\species.md",
+      "bytes": 273,
+      "sha256": "8b8133f678a44b5f70fb457710fccaf58887775b1ee800e2bf71530b4ddce036",
+      "claimed": "8b8133f678a44b5f70fb457710fccaf58887775b1ee800e2bf71530b4ddce036"
+    },
+    {
+      "path": "\\\\?\\C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\strict\\adult-retinal-foveal-ten-layer-column-cochlear-organ-of-corti-scala-media-tectorial-hair-cells-and-blood-brain-barrier-myelinated-node-of-ranvier-skl2.hmc",
+      "bytes": 34094131,
+      "sha256": "4f61819b7af89dfeed1b16ca92a49eff2ca207ac675eda1cccb702e32df3753f",
+      "claimed": "4f61819b7af89dfeed1b16ca92a49eff2ca207ac675eda1cccb702e32df3753f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\verify.log",
+      "bytes": 4707,
+      "sha256": "b7ef4a5ae675884a104d6453114185d39adadf9553ccda9ca249abdc4c64440b",
+      "claimed": "b7ef4a5ae675884a104d6453114185d39adadf9553ccda9ca249abdc4c64440b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\finish.py",
+      "bytes": 11903,
+      "sha256": "f56f09c7c84128185e36bcdbc390f63125a97af243815ecda8f1ab8f1b6e6887",
+      "claimed": "f56f09c7c84128185e36bcdbc390f63125a97af243815ecda8f1ab8f1b6e6887"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\geometry.py",
+      "bytes": 21261,
+      "sha256": "b46b05a3f0da16fca7adc1dc861c20c85b9a4be85c2921b1200c8718953ef580",
+      "claimed": "b46b05a3f0da16fca7adc1dc861c20c85b9a4be85c2921b1200c8718953ef580"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\inspection-phase-bbb-node\\export\\bbb-node-native-open-inspection.10d",
+      "bytes": 190400,
+      "sha256": "d37b4f7fd1b34464a64a41ff764579fe03198519dd7a249270b471d6fa873dec",
+      "claimed": "d37b4f7fd1b34464a64a41ff764579fe03198519dd7a249270b471d6fa873dec"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\inspection-phase-bbb-node\\preview\\front-view-assumed.png",
+      "bytes": 225138,
+      "sha256": "f63624302d8d2aad77651ab856ab3764eb0c4c5c00137e519a0600b0489c0428",
+      "claimed": "f63624302d8d2aad77651ab856ab3764eb0c4c5c00137e519a0600b0489c0428"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\inspection-phase-bbb-node\\preview\\review-receipt.json",
+      "bytes": 3754,
+      "sha256": "a5209131937d5ac0b187f42b59ea0cd107a6c89d321c6a82adeec84bebcac454",
+      "claimed": "a5209131937d5ac0b187f42b59ea0cd107a6c89d321c6a82adeec84bebcac454"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\inspection-phase-bbb-node\\preview\\side-view-assumed.png",
+      "bytes": 233396,
+      "sha256": "8bfb88bad0fe3872daa9261f834772419d63deb2f6ce66459f8d3d20b68ebbe4",
+      "claimed": "8bfb88bad0fe3872daa9261f834772419d63deb2f6ce66459f8d3d20b68ebbe4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\inspection-phase-bbb-node\\preview\\three-quarter-view-assumed.png",
+      "bytes": 263767,
+      "sha256": "e21ac8d62d683f6ecc86ff981d68d7a0f2875f7abccd09bbf75971ca5a625e9a",
+      "claimed": "e21ac8d62d683f6ecc86ff981d68d7a0f2875f7abccd09bbf75971ca5a625e9a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\inspection-phase-bbb-node\\source.vibe",
+      "bytes": 296497,
+      "sha256": "9927e720dbe2d88df1468970ae74053ded7844dce0f09b3c3abf4532cf944f90",
+      "claimed": "9927e720dbe2d88df1468970ae74053ded7844dce0f09b3c3abf4532cf944f90"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\inspection-phase-corti\\export\\corti-native-open-inspection.10d",
+      "bytes": 152768,
+      "sha256": "38d38a9a42d1f6fbfd17b3a99ccec8eba7b387480194e84491a8479324982a94",
+      "claimed": "38d38a9a42d1f6fbfd17b3a99ccec8eba7b387480194e84491a8479324982a94"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\inspection-phase-corti\\preview\\front-view-assumed.png",
+      "bytes": 488341,
+      "sha256": "cc4e01d7acd616474ede8e66eddefa8a4ef9fe6223897f1d7954c3a434a9ff10",
+      "claimed": "cc4e01d7acd616474ede8e66eddefa8a4ef9fe6223897f1d7954c3a434a9ff10"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\inspection-phase-corti\\preview\\review-receipt.json",
+      "bytes": 3752,
+      "sha256": "5887533418ae2eb64e20d3f42941b3036c49c91207410fa7852d195d1f5d94d7",
+      "claimed": "5887533418ae2eb64e20d3f42941b3036c49c91207410fa7852d195d1f5d94d7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\inspection-phase-corti\\preview\\side-view-assumed.png",
+      "bytes": 182793,
+      "sha256": "da3fb452d0d2a0481ca6c045d599a73a44b47260ddfd0f15035d85d879b44421",
+      "claimed": "da3fb452d0d2a0481ca6c045d599a73a44b47260ddfd0f15035d85d879b44421"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\inspection-phase-corti\\preview\\three-quarter-view-assumed.png",
+      "bytes": 372923,
+      "sha256": "8b696d8355b0227832ff43dfd1d916271a877f906cfac12d16808c7158fbac47",
+      "claimed": "8b696d8355b0227832ff43dfd1d916271a877f906cfac12d16808c7158fbac47"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\inspection-phase-corti\\source.vibe",
+      "bytes": 273446,
+      "sha256": "b656394838a76b2a6d5fae3bb5e406e81c45c9cbddff909f0ce90b58b78b52b7",
+      "claimed": "b656394838a76b2a6d5fae3bb5e406e81c45c9cbddff909f0ce90b58b78b52b7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\inspection-phase-retina\\export\\retina-native-open-inspection.10d",
+      "bytes": 525248,
+      "sha256": "fad96bfcbf3ebba611fa72d73093d7001cf9f6af1bcc18bf5075242649fe3da3",
+      "claimed": "fad96bfcbf3ebba611fa72d73093d7001cf9f6af1bcc18bf5075242649fe3da3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\inspection-phase-retina\\preview\\front-view-assumed.png",
+      "bytes": 357556,
+      "sha256": "a7eba5145a89098dadd6acff4a4856fb43245f30cc4ae6e7511126975a3931c1",
+      "claimed": "a7eba5145a89098dadd6acff4a4856fb43245f30cc4ae6e7511126975a3931c1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\inspection-phase-retina\\preview\\review-receipt.json",
+      "bytes": 3776,
+      "sha256": "9b459150ea85c0f688eee65e976744bac64adda9a5b20edc5e950a14003fd433",
+      "claimed": "9b459150ea85c0f688eee65e976744bac64adda9a5b20edc5e950a14003fd433"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\inspection-phase-retina\\preview\\side-view-assumed.png",
+      "bytes": 319611,
+      "sha256": "be0a002cc84f647cbd7a64ec9c8ebbfa0846eeb58cc8cce5a4c9a0015266c43b",
+      "claimed": "be0a002cc84f647cbd7a64ec9c8ebbfa0846eeb58cc8cce5a4c9a0015266c43b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\inspection-phase-retina\\preview\\three-quarter-view-assumed.png",
+      "bytes": 509810,
+      "sha256": "07c8d90313d26565bb35022b85c73736f2af8367515bb9d8e7a3a736e0dc4639",
+      "claimed": "07c8d90313d26565bb35022b85c73736f2af8367515bb9d8e7a3a736e0dc4639"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\inspection-phase-retina\\source.vibe",
+      "bytes": 979582,
+      "sha256": "7b7728bff82656c41f787a38f30166c5027c7c2ec1ba044e70d8b1857962f8a5",
+      "claimed": "7b7728bff82656c41f787a38f30166c5027c7c2ec1ba044e70d8b1857962f8a5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\inspection.py",
+      "bytes": 5570,
+      "sha256": "eeb2312abe96921ce32203ef5998750009e917aa066283e7d6b2d72cf88a3170",
+      "claimed": "eeb2312abe96921ce32203ef5998750009e917aa066283e7d6b2d72cf88a3170"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-apposed-inspections-contact.png",
+      "bytes": 117333,
+      "sha256": "90010f2b986af18225a90fef34fa066eff2c601d9c7dfcdd9a1b6fa5e4275aaf",
+      "claimed": "90010f2b986af18225a90fef34fa066eff2c601d9c7dfcdd9a1b6fa5e4275aaf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-capillary-apposed\\export\\capillary-section-source.10d",
+      "bytes": 262208,
+      "sha256": "cc612c74cbcd2d2c2581c5251f8f7d0f20f3b94fdf05685a333fa9a24858a898",
+      "claimed": "cc612c74cbcd2d2c2581c5251f8f7d0f20f3b94fdf05685a333fa9a24858a898"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-capillary-apposed\\export\\capillary.sdfb",
+      "bytes": 239680,
+      "sha256": "ffd7c9d625fd3eb70854c041a314cb7976da992aaef6d9c3a7bc9fb70fdb5733",
+      "claimed": "ffd7c9d625fd3eb70854c041a314cb7976da992aaef6d9c3a7bc9fb70fdb5733"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-capillary-apposed\\source.vibe",
+      "bytes": 35858,
+      "sha256": "4eb00aff2b54df8785869c85ff27bcb6a1ac422aac64f2b25179eede8568b92b",
+      "claimed": "4eb00aff2b54df8785869c85ff27bcb6a1ac422aac64f2b25179eede8568b92b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-dissection-apposed\\export\\dissection-section-source.10d",
+      "bytes": 656512,
+      "sha256": "54cbd999a5db120384fa65ba443bca5dcc21490d1eb0be8e36411be29188b928",
+      "claimed": "54cbd999a5db120384fa65ba443bca5dcc21490d1eb0be8e36411be29188b928"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-dissection-apposed\\export\\dissection.sdfb",
+      "bytes": 580672,
+      "sha256": "37ca112216e54a6865dd2f6da9f77979aa569d02cd3e16f8e57e43d709bc32ad",
+      "claimed": "37ca112216e54a6865dd2f6da9f77979aa569d02cd3e16f8e57e43d709bc32ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-dissection-apposed\\source.vibe",
+      "bytes": 157808,
+      "sha256": "16b57657cb684bab720f5f2cb5bfe87da528f3ec68c5b5ba9a9c6253eefbbf8f",
+      "claimed": "16b57657cb684bab720f5f2cb5bfe87da528f3ec68c5b5ba9a9c6253eefbbf8f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-intact-apposed\\export\\intact-section-source.10d",
+      "bytes": 619648,
+      "sha256": "d34956582b69f6adb123eb2fe7abd40ddf258ad54d05e63832087228d53825fe",
+      "claimed": "d34956582b69f6adb123eb2fe7abd40ddf258ad54d05e63832087228d53825fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-intact-apposed\\export\\intact.sdfb",
+      "bytes": 580672,
+      "sha256": "ae08bcb8c8bdfd0dede842c44d204bfded1fe864fa0b9e96591b021f2b1e3daa",
+      "claimed": "ae08bcb8c8bdfd0dede842c44d204bfded1fe864fa0b9e96591b021f2b1e3daa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-intact-apposed\\source.vibe",
+      "bytes": 76520,
+      "sha256": "9738b1e11c73f0cb0f38b3327da084162cd312348dbfa26e719a968014625af7",
+      "claimed": "9738b1e11c73f0cb0f38b3327da084162cd312348dbfa26e719a968014625af7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-media-apposed\\export\\media-section-source.10d",
+      "bytes": 585792,
+      "sha256": "13c18f2e4eb5b298f05a5e9c74e38d1b4a1756ea570c082b6bf5da65a04dadbe",
+      "claimed": "13c18f2e4eb5b298f05a5e9c74e38d1b4a1756ea570c082b6bf5da65a04dadbe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-media-apposed\\export\\media.sdfb",
+      "bytes": 470080,
+      "sha256": "652a4d0b08e0d6ad5bc11dcb0166d3b43664bf3af8eef372c8f77120be549456",
+      "claimed": "652a4d0b08e0d6ad5bc11dcb0166d3b43664bf3af8eef372c8f77120be549456"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-media-apposed\\source.vibe",
+      "bytes": 215207,
+      "sha256": "f099ae778d49e10bfd99b6cc79406b5e55af3c7d8aebff1097929882e4282937",
+      "claimed": "f099ae778d49e10bfd99b6cc79406b5e55af3c7d8aebff1097929882e4282937"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-periaxonal-apposed-typed\\export\\periaxonal-section-source.10d",
+      "bytes": 350784,
+      "sha256": "6eb08afa9f29020e2dc6578cc141cc648aeb4bbc3aea6d3f49a6b336a0e4066f",
+      "claimed": "6eb08afa9f29020e2dc6578cc141cc648aeb4bbc3aea6d3f49a6b336a0e4066f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-periaxonal-apposed-typed\\export\\periaxonal.sdfb",
+      "bytes": 246592,
+      "sha256": "7a7b865b3313505326b5cbd00ede6129151064b774182b1bd562c1be20d8a1b2",
+      "claimed": "7a7b865b3313505326b5cbd00ede6129151064b774182b1bd562c1be20d8a1b2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-periaxonal-apposed-typed\\source.vibe",
+      "bytes": 143136,
+      "sha256": "43fd02dcc7a8b618de2ce30ca8d7c8c058ff7951cd4108e376ac27f2bb6ae36d",
+      "claimed": "43fd02dcc7a8b618de2ce30ca8d7c8c058ff7951cd4108e376ac27f2bb6ae36d"
+    },
+    {
+      "path": "\\\\?\\C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-primary-apposed-histology\\export\\adult-retinal-foveal-ten-layer-column-cochlear-organ-of-corti-scala-media-tectorial-hair-cells-and-blood-brain-barrier-myelinated-node-of-ranvier-skl2.sdfb",
+      "bytes": 222400,
+      "sha256": "c7f1cf1ac807d9ca85a17adcf998957c6685dfda95a5cc6fd829a60eb2a08c8c",
+      "claimed": "c7f1cf1ac807d9ca85a17adcf998957c6685dfda95a5cc6fd829a60eb2a08c8c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-primary-apposed-histology\\source.vibe",
+      "bytes": 1266961,
+      "sha256": "9ef76d5ff2d0b3cf21de5497338116e01a855673ef0985b90d13cc7421c2af16",
+      "claimed": "9ef76d5ff2d0b3cf21de5497338116e01a855673ef0985b90d13cc7421c2af16"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-release-cuts-apposed\\export\\controls\\coronal-organ-of-corti-three-scalae-and-tunnel.json",
+      "bytes": 1469,
+      "sha256": "dde314efec784fe0f498b25aad09668602cd8419cd24fcc02621c87fcb384340",
+      "claimed": "dde314efec784fe0f498b25aad09668602cd8419cd24fcc02621c87fcb384340"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-release-cuts-apposed\\export\\controls\\sagittal-ten-layer-retinal-foveal-column.json",
+      "bytes": 1087,
+      "sha256": "38d8b6c979bbd85a5111414c72752948156bf9e699bc64a6adeb4c8c999ed11c",
+      "claimed": "38d8b6c979bbd85a5111414c72752948156bf9e699bc64a6adeb4c8c999ed11c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-release-cuts-apposed\\export\\controls\\transverse-node-of-ranvier-and-bbb-capillary.json",
+      "bytes": 1090,
+      "sha256": "bd6cb19d9d85cc32422e356208cb5b2e7a55db087f966f47a46b916fc30f00da",
+      "claimed": "bd6cb19d9d85cc32422e356208cb5b2e7a55db087f966f47a46b916fc30f00da"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-release-cuts-apposed\\export\\sections\\coronal-scala-media-endolymph.json",
+      "bytes": 1475,
+      "sha256": "0a235146af679a89a336c0c9977248cdae65dffbc52c593d7e2c06c46662218d",
+      "claimed": "0a235146af679a89a336c0c9977248cdae65dffbc52c593d7e2c06c46662218d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-release-cuts-apposed\\export\\sections\\coronal-scala-tympani-perilymph.json",
+      "bytes": 1486,
+      "sha256": "fae7e8e291f25dca1c0185660e59dd5dfdfee2f517f8b84f48d3b3e576c62e86",
+      "claimed": "fae7e8e291f25dca1c0185660e59dd5dfdfee2f517f8b84f48d3b3e576c62e86"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-release-cuts-apposed\\export\\sections\\coronal-scala-vestibuli-perilymph.json",
+      "bytes": 1455,
+      "sha256": "2408ca0dcda180d1a73d04b4ad7b99163fa35fa9491fcc10a74cbe0333b08709",
+      "claimed": "2408ca0dcda180d1a73d04b4ad7b99163fa35fa9491fcc10a74cbe0333b08709"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-release-cuts-apposed\\export\\sections\\coronal-tunnel-of-corti-cortilymph.json",
+      "bytes": 1456,
+      "sha256": "49f8e83360135a7df63d3ed33fa81f673963b993a844da8d7b256efc97fc1613",
+      "claimed": "49f8e83360135a7df63d3ed33fa81f673963b993a844da8d7b256efc97fc1613"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-release-cuts-apposed\\export\\sections\\sagittal-intact-apposed-retinal-filling.json",
+      "bytes": 1092,
+      "sha256": "544dd7c318e35d7d135247dc37be783a4e135eba349ea0b10ea323908769c06a",
+      "claimed": "544dd7c318e35d7d135247dc37be783a4e135eba349ea0b10ea323908769c06a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-release-cuts-apposed\\export\\sections\\sagittal-retina-rpe-teaching-separation.json",
+      "bytes": 1472,
+      "sha256": "de1fe379b07e2d10c4ce70fc88d76c85d1470ad859bf6cd1e790eec76894256f",
+      "claimed": "de1fe379b07e2d10c4ce70fc88d76c85d1470ad859bf6cd1e790eec76894256f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-release-cuts-apposed\\export\\sections\\transverse-bbb-endothelial-capillary-blood.json",
+      "bytes": 1458,
+      "sha256": "c198d0509e1cc55e7e7c8bf35c082914a5b18d7f1286d9c012751e70c1d72cd6",
+      "claimed": "c198d0509e1cc55e7e7c8bf35c082914a5b18d7f1286d9c012751e70c1d72cd6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-release-cuts-apposed\\export\\sections\\transverse-internodal-periaxonal-cleft.json",
+      "bytes": 1477,
+      "sha256": "194165751d48495f97d1b36e4272e1fe593ee29cb6f8b531d25488c7425d4fbf",
+      "claimed": "194165751d48495f97d1b36e4272e1fe593ee29cb6f8b531d25488c7425d4fbf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-release-cuts-apposed\\source.vibe",
+      "bytes": 3383,
+      "sha256": "8e697b1c245d58e63df200b0f89c4345cb09c046ea6b1348f4c3c02c6c751c4a",
+      "claimed": "8e697b1c245d58e63df200b0f89c4345cb09c046ea6b1348f4c3c02c6c751c4a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-tunnel-apposed-registered-window\\export\\tunnel-section-source.10d",
+      "bytes": 572288,
+      "sha256": "a8960a166d901aef4cf87c2cb7da2b988a788132d109946b06464c8a2ff12958",
+      "claimed": "a8960a166d901aef4cf87c2cb7da2b988a788132d109946b06464c8a2ff12958"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-tunnel-apposed-registered-window\\export\\tunnel.sdfb",
+      "bytes": 543808,
+      "sha256": "4a23867f0253f68694522ded6021a60713e8e9092a68a1aa317fcd688c1fd21a",
+      "claimed": "4a23867f0253f68694522ded6021a60713e8e9092a68a1aa317fcd688c1fd21a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-tunnel-apposed-registered-window\\source.vibe",
+      "bytes": 36538,
+      "sha256": "a06550b20f55db682a6f33bd182a68154b7833f03a3afd2b1f6bcdd2e38938d5",
+      "claimed": "a06550b20f55db682a6f33bd182a68154b7833f03a3afd2b1f6bcdd2e38938d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-tympani-apposed-typed\\export\\tympani-section-source.10d",
+      "bytes": 548992,
+      "sha256": "582feb8d05db924acda4c7d8584205e923ab21e7729b93c9b5b9e6d08b6ddf68",
+      "claimed": "582feb8d05db924acda4c7d8584205e923ab21e7729b93c9b5b9e6d08b6ddf68"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-tympani-apposed-typed\\export\\tympani.sdfb",
+      "bytes": 520768,
+      "sha256": "eaf2feef896a872bbe9bf5fcd9b54c54eff6b8743eb96fbee4703b724125c847",
+      "claimed": "eaf2feef896a872bbe9bf5fcd9b54c54eff6b8743eb96fbee4703b724125c847"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-tympani-apposed-typed\\source.vibe",
+      "bytes": 35713,
+      "sha256": "b34243cc54a068c2ac60d7694ba756b3ebe45e04c7a31fc89df6e59ffa6d22eb",
+      "claimed": "b34243cc54a068c2ac60d7694ba756b3ebe45e04c7a31fc89df6e59ffa6d22eb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-vestibuli-apposed\\export\\vestibuli-section-source.10d",
+      "bytes": 461376,
+      "sha256": "db0b9753d500b913d24b26be94c873bb7da14603afe9aeedf82ed2579a3c1bf9",
+      "claimed": "db0b9753d500b913d24b26be94c873bb7da14603afe9aeedf82ed2579a3c1bf9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-vestibuli-apposed\\export\\vestibuli.sdfb",
+      "bytes": 433216,
+      "sha256": "fc0277288a63854acfee62975893bcb9184094a60ec98bd5acb4039d0e95a4b2",
+      "claimed": "fc0277288a63854acfee62975893bcb9184094a60ec98bd5acb4039d0e95a4b2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-vestibuli-apposed\\source.vibe",
+      "bytes": 35212,
+      "sha256": "243f648bd048a840be6d7db940f5fbba29cdb5d26af713a7d5e1ceb475beba38",
+      "claimed": "243f648bd048a840be6d7db940f5fbba29cdb5d26af713a7d5e1ceb475beba38"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native_cap_replay.py",
+      "bytes": 7322,
+      "sha256": "4c767bf3357c8fdbf11942bed9c064333aca7cd78f9136c849be0e68e362a68e",
+      "claimed": "4c767bf3357c8fdbf11942bed9c064333aca7cd78f9136c849be0e68e362a68e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\selection.json",
+      "bytes": 9901,
+      "sha256": "c45153524fd96f2ae8f8b1dccafd158c080872f6e98a036c433260687d279c1b",
+      "claimed": "c45153524fd96f2ae8f8b1dccafd158c080872f6e98a036c433260687d279c1b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\semantics.py",
+      "bytes": 10868,
+      "sha256": "ff05fbf992518684007375f4879765d72a6b832f3ec3371a92dc6ba70620266c",
+      "claimed": "ff05fbf992518684007375f4879765d72a6b832f3ec3371a92dc6ba70620266c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\verify_native.py",
+      "bytes": 14719,
+      "sha256": "5e65cd554d65a9d332572a2a45717bbba0958759d7d1b94db38643f30cbbdbd7",
+      "claimed": "5e65cd554d65a9d332572a2a45717bbba0958759d7d1b94db38643f30cbbdbd7"
+    }
+  ],
+  "discovered": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical\\adult-retinal-foveal-ten-layer-column-cochlear-organ-of-corti-scala-media-tectorial-hair-cells-and-blood-brain-barrier-myelinated-node-of-ranvier-skl2.hmc",
+      "bytes": 22460463,
+      "sha256": "ed7e48346adbe73ddd5f5d0e32470793faadb4479a90bf0c1bbccfbce5707a1e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\adult-retinal-foveal-ten-layer-column-cochlear-organ-of-corti-scala-media-tectorial-hair-cells-and-blood-brain-barrier-myelinated-node-of-ranvier-skl2.hmc",
+      "bytes": 34094131,
+      "sha256": "4f61819b7af89dfeed1b16ca92a49eff2ca207ac675eda1cccb702e32df3753f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\inspection-offset-bbb-node\\opened.hmc",
+      "bytes": 480347,
+      "sha256": "40fe90a93069553ad0d91486a3c7668817e871a861d41ded38bcd4753d9f39e5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\inspection-offset-corti\\opened.hmc",
+      "bytes": 443470,
+      "sha256": "bb9b0924b3550db34cc1bba53f407ce3da953ca633c829fe5e83daeecbc05752"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\inspection-offset-retina\\opened.hmc",
+      "bytes": 1520722,
+      "sha256": "dc2ef5a96e1f18c99de4e7cd8284deb2ed9fad12eb48ae2ac55fc260eb8f6a0a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\inspection-phase-bbb-node\\opened.hmc",
+      "bytes": 500828,
+      "sha256": "78aac02402648d656ea70b92bb542c35a8c25de30cde368e52a41a182c5314ff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\inspection-phase-corti\\opened.hmc",
+      "bytes": 443470,
+      "sha256": "bb9b0924b3550db34cc1bba53f407ce3da953ca633c829fe5e83daeecbc05752"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\inspection-phase-retina\\opened.hmc",
+      "bytes": 1520718,
+      "sha256": "3df5f9189db9e70f83278028d5cbe733f6bdd262c920539e02fc1d6e103fb4fa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-capillary\\capillary.hmc",
+      "bytes": 554732,
+      "sha256": "a4c800589c19bdb0c68c5b1aaa09068b8435fabe6bcbb66e3b12d549b2a52dcc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-capillary-apposed\\capillary.hmc",
+      "bytes": 554732,
+      "sha256": "a4c800589c19bdb0c68c5b1aaa09068b8435fabe6bcbb66e3b12d549b2a52dcc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-capillary-laminated\\capillary.hmc",
+      "bytes": 554732,
+      "sha256": "a4c800589c19bdb0c68c5b1aaa09068b8435fabe6bcbb66e3b12d549b2a52dcc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-capillary-phases\\capillary.hmc",
+      "bytes": 554732,
+      "sha256": "a4c800589c19bdb0c68c5b1aaa09068b8435fabe6bcbb66e3b12d549b2a52dcc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts\\cuts.hmc",
+      "bytes": 5743157,
+      "sha256": "62738e3d1684dc06993795e88aa67f616186556c619a93aa7dce5e865484dec0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-final\\cuts.hmc",
+      "bytes": 10313945,
+      "sha256": "de945247c96d9732f73073376f042d466bd17d5b52c444eda8b49beee39f3b8b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-laminated\\cuts.hmc",
+      "bytes": 8995383,
+      "sha256": "02075cb5fd2a45b83868518aa980904ddbd4cc4d572a0bbad3484fa411a9cfde"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-phases-replay\\cuts.hmc",
+      "bytes": 9920717,
+      "sha256": "8fe373033fe2fa4fd8517adc76d117518f2d14be643854002de81e2334a47e31"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-dissection\\dissection.hmc",
+      "bytes": 747252,
+      "sha256": "30fec13091af4264f73d7b27ac010e6e142a9121acf20135b81cf31f5d5f2b2f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-dissection-apposed\\dissection.hmc",
+      "bytes": 1410797,
+      "sha256": "512c9aa54bb483a4da709e8d1631cb3cce3d5903d64fb7c3fd5ea0a3b11f84cc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-dissection-laminated\\dissection.hmc",
+      "bytes": 1410806,
+      "sha256": "5ec8122b08fa8d45b7906ae1ce56fddc7f0e2892b62705b31da540d5efc1a817"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-dissection-phases\\dissection.hmc",
+      "bytes": 1410797,
+      "sha256": "512c9aa54bb483a4da709e8d1631cb3cce3d5903d64fb7c3fd5ea0a3b11f84cc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-gross\\gross.hmc",
+      "bytes": 664897,
+      "sha256": "615c87961e4d0553a540391be38d4ddb7297ebd2e7f031800b889a4611591df9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-gross-apposed\\gross.hmc",
+      "bytes": 935224,
+      "sha256": "0a7c7d44d98aaa9bab84c9c609a897165400e6524e62b20369214d5dffcf9b62"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-gross-laminated\\gross.hmc",
+      "bytes": 890174,
+      "sha256": "ea3c00d37108d6321c64d45f3e671d3e791e119b7c407e5ee30c634b53d4015f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-gross-phases\\gross.hmc",
+      "bytes": 939322,
+      "sha256": "1f9da043526517d239af8d8f13553b4f49d658389de876e1012e7bd26d18e205"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-gross-strata\\gross.hmc",
+      "bytes": 939319,
+      "sha256": "e5c70e8c3601aed70bc6151f52c7256140a97c6639b19e775c7ae293dedd8c4f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-intact\\intact.hmc",
+      "bytes": 628449,
+      "sha256": "9d9613bb791392922965c3a17a06c3cef60b7168ef317a9e75fb8911193b57ed"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-intact-apposed\\intact.hmc",
+      "bytes": 1291995,
+      "sha256": "361710915d212e8b8f7a5f63940cb4508ad87a2a8f3f81b6281d51f4cd4feb71"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-intact-laminated\\intact.hmc",
+      "bytes": 1291995,
+      "sha256": "361710915d212e8b8f7a5f63940cb4508ad87a2a8f3f81b6281d51f4cd4feb71"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-intact-phases\\intact.hmc",
+      "bytes": 1291995,
+      "sha256": "361710915d212e8b8f7a5f63940cb4508ad87a2a8f3f81b6281d51f4cd4feb71"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-media\\media.hmc",
+      "bytes": 579290,
+      "sha256": "3f49e6a3e8935a3a62b19d813c5da14c53a8639d5b5fe4dac1d5e3e45d13ef21"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-media-apposed\\media.hmc",
+      "bytes": 1291994,
+      "sha256": "1601b8a3b1a02a6352c9e44cc9a0ec44837c8a02db0a959dc18b9e3c79142da6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-media-laminated\\media.hmc",
+      "bytes": 1357534,
+      "sha256": "a6abcef0c881849f56cf36091c0e8aac2bccab7128c8b35afa57fcdbc03f9fdd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-media-phases\\media.hmc",
+      "bytes": 1406684,
+      "sha256": "d1f6be00f101a7c150dc9aa1f30e144459e9dd240bb75e30383e175b306d67a5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-media-strata\\media.hmc",
+      "bytes": 1406688,
+      "sha256": "c5a621f9f5cb049cd3da64bba339c85b1691152f0d8f15392f3e4ba43c01fdb4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-periaxonal\\periaxonal.hmc",
+      "bytes": 759537,
+      "sha256": "2d84aa7cc9a29cdaa94509af6c5920b4966c512f190e208b7d5a6f3917ee2df7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-periaxonal-apposed-typed\\periaxonal.hmc",
+      "bytes": 759538,
+      "sha256": "b12da36a500e661d4449250997b2be70dd80721671b30c1140d1e91e2825c19e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-periaxonal-laminated\\periaxonal.hmc",
+      "bytes": 759537,
+      "sha256": "2d84aa7cc9a29cdaa94509af6c5920b4966c512f190e208b7d5a6f3917ee2df7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-periaxonal-phases-typed\\periaxonal.hmc",
+      "bytes": 759538,
+      "sha256": "b12da36a500e661d4449250997b2be70dd80721671b30c1140d1e91e2825c19e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-primary\\primary.hmc",
+      "bytes": 1091523,
+      "sha256": "33bf2bfbb1706d2d6417f7cfeebb605266a5bb8664af38613d05c82494112274"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-primary-apposed-histology\\primary.hmc",
+      "bytes": 2701084,
+      "sha256": "919f7e5855468de3a1717df1ebd4e19f520d2126f75b62e1b962ef6887e50928"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-primary-laminated\\primary.hmc",
+      "bytes": 1337285,
+      "sha256": "22ab2936ebcefc9e0de621ea4ea1b0800325bd9fcf9ca93d56c44305ec73d9ff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-primary-phases-histology\\primary.hmc",
+      "bytes": 2680599,
+      "sha256": "9e36e1a4f8289aad4b28ab27ca2ec6066da9714adad3deaf021543739b7dd64f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-primary-phases-histology-fit\\primary.hmc",
+      "bytes": 2680601,
+      "sha256": "53ec422a9fe97be0a058a29e9b0554749c7a0c8ac2dc7f8a6a8cc3aef65afbbd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-primary-phases-typed\\primary.hmc",
+      "bytes": 2238232,
+      "sha256": "00e36f2342e1f857ef678bbc7329e312345a653a914f408ae79b2f14cfdbc956"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-release-cuts\\cuts.hmc",
+      "bytes": 10313938,
+      "sha256": "d0255ba020184eb5a5513a57aba9b9c84683a3c3b5692313d0a769c5711fd5f8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-release-cuts-apposed\\cuts.hmc",
+      "bytes": 10690760,
+      "sha256": "e97a8d2e1e83a849b3d49784b271a1f8c2790c772b6ad03cc1206845f8591261"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-tunnel\\tunnel.hmc",
+      "bytes": 579294,
+      "sha256": "9772219ffdc7e764851e80077ce8e5dab6240859737cb9e9c8c9954388fd788f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-tunnel-apposed\\tunnel.hmc",
+      "bytes": 653021,
+      "sha256": "e0e313728a464629e4b8654565791cefd035ba488cdd192bd3dffb9530b9ef80"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-tunnel-apposed-registered-window\\tunnel.hmc",
+      "bytes": 1169110,
+      "sha256": "6e9568f74f174ec8b6fe0f5a4de4e3bc66d971ccddc101969b6ad66ff54479c7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-tunnel-laminated\\tunnel.hmc",
+      "bytes": 653023,
+      "sha256": "197f40e1c0a85cb53b9d5fdecf9eaf704db1a2a000dca692d6160d547c038da6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-tunnel-phases\\tunnel.hmc",
+      "bytes": 653022,
+      "sha256": "8dc1f20d9c7c518606a5260bdacb743f9119781965b9c9758679a2eeeaa01832"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-tunnel-strata\\tunnel.hmc",
+      "bytes": 653022,
+      "sha256": "8dc1f20d9c7c518606a5260bdacb743f9119781965b9c9758679a2eeeaa01832"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-tympani\\tympani.hmc",
+      "bytes": 579295,
+      "sha256": "f04d4a0d533b994fc587f3e0ba2ed46bbed16c6dde6a6026b19331bbdb646d87"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-tympani-apposed-typed\\tympani.hmc",
+      "bytes": 1128162,
+      "sha256": "6f834c4c5692f9c3282e9ab01edc780a85e09eab9128a1a1311b84a7f42906bb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-tympani-laminated\\tympani.hmc",
+      "bytes": 1128163,
+      "sha256": "db7023e2c379b5b192ccda1fba342d42df3d72daaf5f49b92cf25fa928502b44"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-tympani-phases\\tympani.hmc",
+      "bytes": 1128163,
+      "sha256": "db7023e2c379b5b192ccda1fba342d42df3d72daaf5f49b92cf25fa928502b44"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-tympani-phases-typed\\tympani.hmc",
+      "bytes": 1128162,
+      "sha256": "6be1116094782578641f23c5980c5fc5d08dd3cea64e68d2711bb5af1ffd0760"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-tympani-strata\\tympani.hmc",
+      "bytes": 1128163,
+      "sha256": "db7023e2c379b5b192ccda1fba342d42df3d72daaf5f49b92cf25fa928502b44"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-vestibuli\\vestibuli.hmc",
+      "bytes": 579308,
+      "sha256": "28e6f006b3ed10b1af241cada658b4a77bff0ffaeb0b99d870f188351718cc27"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-vestibuli-apposed\\vestibuli.hmc",
+      "bytes": 947947,
+      "sha256": "1d29e273de7fcb2a42113e22917f2e940a5712610689924d78dfbfd9cd41000d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-vestibuli-laminated\\vestibuli.hmc",
+      "bytes": 1021670,
+      "sha256": "096b93474baa7e41666b03f42e790b1124be063210239a3e6152c81ec61c7a70"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-vestibuli-phases\\vestibuli.hmc",
+      "bytes": 1021670,
+      "sha256": "096b93474baa7e41666b03f42e790b1124be063210239a3e6152c81ec61c7a70"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-vestibuli-strata\\vestibuli.hmc",
+      "bytes": 1021670,
+      "sha256": "096b93474baa7e41666b03f42e790b1124be063210239a3e6152c81ec61c7a70"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\prior-apposed-wide-tunnel\\native-release-cuts-apposed\\cuts.hmc",
+      "bytes": 10166487,
+      "sha256": "65abe63412c940539c86d64b0bbdbb2a1ddae92b58ffe44408002bd05fb7a460"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\prior-apposed-pre-ontology-extension\\native-release-cuts-apposed\\cuts.hmc",
+      "bytes": 10682581,
+      "sha256": "0466b0efe31b79d6b1cf38e432b68ca77430be2c65840bee67047045c0bc9d5c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\strict\\adult-retinal-foveal-ten-layer-column-cochlear-organ-of-corti-scala-media-tectorial-hair-cells-and-blood-brain-barrier-myelinated-node-of-ranvier-skl2.hmc",
+      "bytes": 34094131,
+      "sha256": "4f61819b7af89dfeed1b16ca92a49eff2ca207ac675eda1cccb702e32df3753f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical\\strict\\adult-retinal-foveal-ten-layer-column-cochlear-organ-of-corti-scala-media-tectorial-hair-cells-and-blood-brain-barrier-myelinated-node-of-ranvier-skl2.hmc",
+      "bytes": 22460463,
+      "sha256": "ed7e48346adbe73ddd5f5d0e32470793faadb4479a90bf0c1bbccfbce5707a1e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-typed-apposed\\adult-retinal-foveal-ten-layer-column-cochlear-organ-of-corti-scala-media-tectorial-hair-cells-and-blood-brain-barrier-myelinated-node-of-ranvier-skl2.10d",
+      "bytes": 1208704,
+      "sha256": "0d3ea5a600a1fd51480783d7bbb39fbc97579ac788a0bda584399c0521e5ce7e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-typed-final\\adult-retinal-foveal-ten-layer-column-cochlear-organ-of-corti-scala-media-tectorial-hair-cells-and-blood-brain-barrier-myelinated-node-of-ranvier-skl2.10d",
+      "bytes": 1189568,
+      "sha256": "590d881c2e9e7f76eb7c3f9c2c848a8dabc6d2a7ea9742c4aca143f382a1434b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\prior-apposed-wide-tunnel\\native-release-cuts-apposed\\export\\registered-0.10d",
+      "bytes": 1208320,
+      "sha256": "c02b983f33d0d200795834f02bbec4a030c98facc48484981e068547e8c82072"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\prior-apposed-wide-tunnel\\native-release-cuts-apposed\\export\\registered-1.10d",
+      "bytes": 585792,
+      "sha256": "13c18f2e4eb5b298f05a5e9c74e38d1b4a1756ea570c082b6bf5da65a04dadbe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\prior-apposed-wide-tunnel\\native-release-cuts-apposed\\export\\registered-2.10d",
+      "bytes": 548992,
+      "sha256": "582feb8d05db924acda4c7d8584205e923ab21e7729b93c9b5b9e6d08b6ddf68"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\prior-apposed-wide-tunnel\\native-release-cuts-apposed\\export\\registered-3.10d",
+      "bytes": 461376,
+      "sha256": "db0b9753d500b913d24b26be94c873bb7da14603afe9aeedf82ed2579a3c1bf9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\prior-apposed-wide-tunnel\\native-release-cuts-apposed\\export\\registered-4.10d",
+      "bytes": 313920,
+      "sha256": "1963c9bb849e9dfb2124c58f41bae55238eea7e451d9dbacb61d185db812ce2c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\prior-apposed-wide-tunnel\\native-release-cuts-apposed\\export\\registered-5.10d",
+      "bytes": 619648,
+      "sha256": "d34956582b69f6adb123eb2fe7abd40ddf258ad54d05e63832087228d53825fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\prior-apposed-wide-tunnel\\native-release-cuts-apposed\\export\\registered-6.10d",
+      "bytes": 656512,
+      "sha256": "54cbd999a5db120384fa65ba443bca5dcc21490d1eb0be8e36411be29188b928"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\prior-apposed-wide-tunnel\\native-release-cuts-apposed\\export\\registered-7.10d",
+      "bytes": 350784,
+      "sha256": "6eb08afa9f29020e2dc6578cc141cc648aeb4bbc3aea6d3f49a6b336a0e4066f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\prior-apposed-wide-tunnel\\native-release-cuts-apposed\\export\\registered-8.10d",
+      "bytes": 262208,
+      "sha256": "cc612c74cbcd2d2c2581c5251f8f7d0f20f3b94fdf05685a333fa9a24858a898"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\prior-apposed-pre-ontology-extension\\native-release-cuts-apposed\\export\\registered-0.10d",
+      "bytes": 1208320,
+      "sha256": "c02b983f33d0d200795834f02bbec4a030c98facc48484981e068547e8c82072"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\prior-apposed-pre-ontology-extension\\native-release-cuts-apposed\\export\\registered-1.10d",
+      "bytes": 585792,
+      "sha256": "13c18f2e4eb5b298f05a5e9c74e38d1b4a1756ea570c082b6bf5da65a04dadbe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\prior-apposed-pre-ontology-extension\\native-release-cuts-apposed\\export\\registered-2.10d",
+      "bytes": 548992,
+      "sha256": "582feb8d05db924acda4c7d8584205e923ab21e7729b93c9b5b9e6d08b6ddf68"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\prior-apposed-pre-ontology-extension\\native-release-cuts-apposed\\export\\registered-3.10d",
+      "bytes": 461376,
+      "sha256": "db0b9753d500b913d24b26be94c873bb7da14603afe9aeedf82ed2579a3c1bf9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\prior-apposed-pre-ontology-extension\\native-release-cuts-apposed\\export\\registered-4.10d",
+      "bytes": 572288,
+      "sha256": "a8960a166d901aef4cf87c2cb7da2b988a788132d109946b06464c8a2ff12958"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\prior-apposed-pre-ontology-extension\\native-release-cuts-apposed\\export\\registered-5.10d",
+      "bytes": 619648,
+      "sha256": "d34956582b69f6adb123eb2fe7abd40ddf258ad54d05e63832087228d53825fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\prior-apposed-pre-ontology-extension\\native-release-cuts-apposed\\export\\registered-6.10d",
+      "bytes": 656512,
+      "sha256": "54cbd999a5db120384fa65ba443bca5dcc21490d1eb0be8e36411be29188b928"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\prior-apposed-pre-ontology-extension\\native-release-cuts-apposed\\export\\registered-7.10d",
+      "bytes": 350784,
+      "sha256": "6eb08afa9f29020e2dc6578cc141cc648aeb4bbc3aea6d3f49a6b336a0e4066f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\prior-apposed-pre-ontology-extension\\native-release-cuts-apposed\\export\\registered-8.10d",
+      "bytes": 262208,
+      "sha256": "cc612c74cbcd2d2c2581c5251f8f7d0f20f3b94fdf05685a333fa9a24858a898"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-vestibuli-strata\\export\\vestibuli-section-source.10d",
+      "bytes": 498240,
+      "sha256": "e7de8dba4ed0fc6f4d85aca99c9227c7941cd3457a075ac53275696ed002c481"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-vestibuli-phases\\export\\vestibuli-section-source.10d",
+      "bytes": 498240,
+      "sha256": "e7de8dba4ed0fc6f4d85aca99c9227c7941cd3457a075ac53275696ed002c481"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-vestibuli-laminated\\export\\vestibuli-section-source.10d",
+      "bytes": 498240,
+      "sha256": "e7de8dba4ed0fc6f4d85aca99c9227c7941cd3457a075ac53275696ed002c481"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-vestibuli\\export\\vestibuli-section-source.10d",
+      "bytes": 277376,
+      "sha256": "e157b7d29fee8197d7bcb6d6de52905f27b3492d716fe474f6657a7013dde18d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-tympani-strata\\export\\tympani-section-source.10d",
+      "bytes": 548928,
+      "sha256": "a05ad8745ac4df0009b368c32d24329e829eae44af5357cdeb4c00f6cbc7ad8d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-tympani-phases-typed\\export\\tympani-section-source.10d",
+      "bytes": 548992,
+      "sha256": "385ca7ac328ffe2d6c16ddeb1e007a32a4486aaba08f73c21c934469b3e7c680"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-tympani-phases\\export\\tympani-section-source.10d",
+      "bytes": 548928,
+      "sha256": "a05ad8745ac4df0009b368c32d24329e829eae44af5357cdeb4c00f6cbc7ad8d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-tympani-laminated\\export\\tympani-section-source.10d",
+      "bytes": 548928,
+      "sha256": "a05ad8745ac4df0009b368c32d24329e829eae44af5357cdeb4c00f6cbc7ad8d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-tympani\\export\\tympani-section-source.10d",
+      "bytes": 277312,
+      "sha256": "034ec720cd47a2711c799a7556092196cf87d91addd554fca2146a99abda30fa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-tunnel-strata\\export\\tunnel-section-source.10d",
+      "bytes": 313920,
+      "sha256": "fca954eecb43efa00ff123009268c8a048648e6dc02ef4863cb88cc61567f3af"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-tunnel-phases\\export\\tunnel-section-source.10d",
+      "bytes": 313920,
+      "sha256": "fca954eecb43efa00ff123009268c8a048648e6dc02ef4863cb88cc61567f3af"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-tunnel-laminated\\export\\tunnel-section-source.10d",
+      "bytes": 313920,
+      "sha256": "4c2730d5d7ff28f348bccb2512e14b72547c47b96b0a34e4b3e5d094692ac0f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-tunnel-apposed\\export\\tunnel-section-source.10d",
+      "bytes": 313920,
+      "sha256": "1963c9bb849e9dfb2124c58f41bae55238eea7e451d9dbacb61d185db812ce2c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-tunnel\\export\\tunnel-section-source.10d",
+      "bytes": 277312,
+      "sha256": "1f2b85ca61a0b466b40e14e4e9d059a7cf09ccbb97cc3a925c694f7cf1187deb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-release-cuts-apposed\\export\\registered-0.10d",
+      "bytes": 1208704,
+      "sha256": "0d3ea5a600a1fd51480783d7bbb39fbc97579ac788a0bda584399c0521e5ce7e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-release-cuts-apposed\\export\\registered-1.10d",
+      "bytes": 585792,
+      "sha256": "13c18f2e4eb5b298f05a5e9c74e38d1b4a1756ea570c082b6bf5da65a04dadbe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-release-cuts-apposed\\export\\registered-2.10d",
+      "bytes": 548992,
+      "sha256": "582feb8d05db924acda4c7d8584205e923ab21e7729b93c9b5b9e6d08b6ddf68"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-release-cuts-apposed\\export\\registered-3.10d",
+      "bytes": 461376,
+      "sha256": "db0b9753d500b913d24b26be94c873bb7da14603afe9aeedf82ed2579a3c1bf9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-release-cuts-apposed\\export\\registered-4.10d",
+      "bytes": 572288,
+      "sha256": "a8960a166d901aef4cf87c2cb7da2b988a788132d109946b06464c8a2ff12958"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-release-cuts-apposed\\export\\registered-5.10d",
+      "bytes": 619648,
+      "sha256": "d34956582b69f6adb123eb2fe7abd40ddf258ad54d05e63832087228d53825fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-release-cuts-apposed\\export\\registered-6.10d",
+      "bytes": 656512,
+      "sha256": "54cbd999a5db120384fa65ba443bca5dcc21490d1eb0be8e36411be29188b928"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-release-cuts-apposed\\export\\registered-7.10d",
+      "bytes": 350784,
+      "sha256": "6eb08afa9f29020e2dc6578cc141cc648aeb4bbc3aea6d3f49a6b336a0e4066f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-release-cuts-apposed\\export\\registered-8.10d",
+      "bytes": 262208,
+      "sha256": "cc612c74cbcd2d2c2581c5251f8f7d0f20f3b94fdf05685a333fa9a24858a898"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-release-cuts\\export\\registered-0.10d",
+      "bytes": 1189568,
+      "sha256": "590d881c2e9e7f76eb7c3f9c2c848a8dabc6d2a7ea9742c4aca143f382a1434b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-release-cuts\\export\\registered-1.10d",
+      "bytes": 641088,
+      "sha256": "177f5f5c822df76bf5c504eafc23e204316376dd84adc2dac30a68bd1bd47c94"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-release-cuts\\export\\registered-2.10d",
+      "bytes": 548992,
+      "sha256": "385ca7ac328ffe2d6c16ddeb1e007a32a4486aaba08f73c21c934469b3e7c680"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-release-cuts\\export\\registered-3.10d",
+      "bytes": 498240,
+      "sha256": "e7de8dba4ed0fc6f4d85aca99c9227c7941cd3457a075ac53275696ed002c481"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-release-cuts\\export\\registered-4.10d",
+      "bytes": 313920,
+      "sha256": "fca954eecb43efa00ff123009268c8a048648e6dc02ef4863cb88cc61567f3af"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-release-cuts\\export\\registered-5.10d",
+      "bytes": 619648,
+      "sha256": "d34956582b69f6adb123eb2fe7abd40ddf258ad54d05e63832087228d53825fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-release-cuts\\export\\registered-6.10d",
+      "bytes": 656512,
+      "sha256": "54cbd999a5db120384fa65ba443bca5dcc21490d1eb0be8e36411be29188b928"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-release-cuts\\export\\registered-7.10d",
+      "bytes": 350784,
+      "sha256": "6eb08afa9f29020e2dc6578cc141cc648aeb4bbc3aea6d3f49a6b336a0e4066f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-release-cuts\\export\\registered-8.10d",
+      "bytes": 262208,
+      "sha256": "cc612c74cbcd2d2c2581c5251f8f7d0f20f3b94fdf05685a333fa9a24858a898"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-primary\\export\\adult-retinal-foveal-ten-layer-column-cochlear-organ-of-corti-scala-media-tectorial-hair-cells-and-blood-brain-barrier-myelinated-node-of-ranvier-skl2.10d",
+      "bytes": 467392,
+      "sha256": "fba3c6a9ab9be8378d3f00a460ee4411478c5eb453551577353f0798d0ae1abd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-periaxonal-phases-typed\\export\\periaxonal-section-source.10d",
+      "bytes": 350784,
+      "sha256": "6eb08afa9f29020e2dc6578cc141cc648aeb4bbc3aea6d3f49a6b336a0e4066f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-periaxonal-laminated\\export\\periaxonal-section-source.10d",
+      "bytes": 350784,
+      "sha256": "585757311af5b6d3c8a35c4f07ac913959ef3e48f83bc5b904e05d0e9be98494"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-periaxonal\\export\\periaxonal-section-source.10d",
+      "bytes": 350784,
+      "sha256": "585757311af5b6d3c8a35c4f07ac913959ef3e48f83bc5b904e05d0e9be98494"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-media-strata\\export\\media-section-source.10d",
+      "bytes": 641088,
+      "sha256": "9cb16f925ea3c10d6ce0f0ffa4e75e62007bf27cd6e3b2fbf0f6e927d8e3c89d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-media-phases\\export\\media-section-source.10d",
+      "bytes": 641088,
+      "sha256": "177f5f5c822df76bf5c504eafc23e204316376dd84adc2dac30a68bd1bd47c94"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-media-laminated\\export\\media-section-source.10d",
+      "bytes": 624960,
+      "sha256": "a7f242fd56c2a3ec27bf139ebb882e0c9c03b0fad892e8f6e05f520150a4ca62"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-media\\export\\media-section-source.10d",
+      "bytes": 277376,
+      "sha256": "d1551bd29ab80f1b1315e37da04a3bdd0886b5aa6d143ffd3fe1746f66fbc551"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-intact-phases\\export\\intact-section-source.10d",
+      "bytes": 619648,
+      "sha256": "d34956582b69f6adb123eb2fe7abd40ddf258ad54d05e63832087228d53825fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-intact-laminated\\export\\intact-section-source.10d",
+      "bytes": 619648,
+      "sha256": "d34956582b69f6adb123eb2fe7abd40ddf258ad54d05e63832087228d53825fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-intact\\export\\intact-section-source.10d",
+      "bytes": 287872,
+      "sha256": "3c439e00d24ab6586902cb88f0794f49867f8e4c5bb8e2a7514f1565145c1a55"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-gross-strata\\export\\native-gross.10d",
+      "bytes": 344320,
+      "sha256": "9a6715296fb95e3390f300477cdf7b2d28d0123e958b0c465e02cc93e164c121"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-gross-phases\\export\\native-gross.10d",
+      "bytes": 344320,
+      "sha256": "54f93ee13a840cd457952ce14fd435b89845ef8769eb26ed3444ac6cda0e48f8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-gross-laminated\\export\\native-gross.10d",
+      "bytes": 328192,
+      "sha256": "0f8df634e78529b17e5476156920ce4d2915ebbc10fd0680e6d24dbe27e61b60"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-gross-apposed\\export\\native-gross.10d",
+      "bytes": 344320,
+      "sha256": "640b748c573208fa8315defec8777b83404d858ea1841f34c0e37d31234da117"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-gross\\export\\native-gross.10d",
+      "bytes": 256832,
+      "sha256": "e4795b058527f4e093bd84a7c30c64e65bb9a29aeb0bebfe7a276c34a34f63e4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-dissection-phases\\export\\dissection-section-source.10d",
+      "bytes": 656512,
+      "sha256": "54cbd999a5db120384fa65ba443bca5dcc21490d1eb0be8e36411be29188b928"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-dissection-laminated\\export\\dissection-section-source.10d",
+      "bytes": 656512,
+      "sha256": "0b6ba95bc9643456c60c02c5cdbf66cb3522bf526375b9701f6394f963cd1f46"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-dissection\\export\\dissection-section-source.10d",
+      "bytes": 324736,
+      "sha256": "924a25935c08ba8d8db73c4c66f2ca10aba79d568671f6cb1102da4edccee3f8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-phases-replay\\export\\registered-0.10d",
+      "bytes": 997888,
+      "sha256": "1387ac92681a73b845553a464385ac481bc5ca170a5f016ab75a9fb9c20ab289"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-phases-replay\\export\\registered-1.10d",
+      "bytes": 641088,
+      "sha256": "177f5f5c822df76bf5c504eafc23e204316376dd84adc2dac30a68bd1bd47c94"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-phases-replay\\export\\registered-2.10d",
+      "bytes": 548992,
+      "sha256": "385ca7ac328ffe2d6c16ddeb1e007a32a4486aaba08f73c21c934469b3e7c680"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-phases-replay\\export\\registered-3.10d",
+      "bytes": 498240,
+      "sha256": "e7de8dba4ed0fc6f4d85aca99c9227c7941cd3457a075ac53275696ed002c481"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-phases-replay\\export\\registered-4.10d",
+      "bytes": 313920,
+      "sha256": "fca954eecb43efa00ff123009268c8a048648e6dc02ef4863cb88cc61567f3af"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-phases-replay\\export\\registered-5.10d",
+      "bytes": 619648,
+      "sha256": "d34956582b69f6adb123eb2fe7abd40ddf258ad54d05e63832087228d53825fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-phases-replay\\export\\registered-6.10d",
+      "bytes": 656512,
+      "sha256": "54cbd999a5db120384fa65ba443bca5dcc21490d1eb0be8e36411be29188b928"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-phases-replay\\export\\registered-7.10d",
+      "bytes": 350784,
+      "sha256": "6eb08afa9f29020e2dc6578cc141cc648aeb4bbc3aea6d3f49a6b336a0e4066f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-phases-replay\\export\\registered-8.10d",
+      "bytes": 262208,
+      "sha256": "cc612c74cbcd2d2c2581c5251f8f7d0f20f3b94fdf05685a333fa9a24858a898"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-laminated\\export\\registered-0.10d",
+      "bytes": 551424,
+      "sha256": "461cacfc751ce5a9e28af849046d12ee8c9d624c68ebb9ec75a488f24e914d20"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-laminated\\export\\registered-1.10d",
+      "bytes": 624960,
+      "sha256": "a7f242fd56c2a3ec27bf139ebb882e0c9c03b0fad892e8f6e05f520150a4ca62"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-laminated\\export\\registered-2.10d",
+      "bytes": 548928,
+      "sha256": "a05ad8745ac4df0009b368c32d24329e829eae44af5357cdeb4c00f6cbc7ad8d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-laminated\\export\\registered-3.10d",
+      "bytes": 498240,
+      "sha256": "e7de8dba4ed0fc6f4d85aca99c9227c7941cd3457a075ac53275696ed002c481"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-laminated\\export\\registered-4.10d",
+      "bytes": 313920,
+      "sha256": "4c2730d5d7ff28f348bccb2512e14b72547c47b96b0a34e4b3e5d094692ac0f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-laminated\\export\\registered-5.10d",
+      "bytes": 619648,
+      "sha256": "d34956582b69f6adb123eb2fe7abd40ddf258ad54d05e63832087228d53825fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-laminated\\export\\registered-6.10d",
+      "bytes": 656512,
+      "sha256": "0b6ba95bc9643456c60c02c5cdbf66cb3522bf526375b9701f6394f963cd1f46"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-laminated\\export\\registered-7.10d",
+      "bytes": 350784,
+      "sha256": "585757311af5b6d3c8a35c4f07ac913959ef3e48f83bc5b904e05d0e9be98494"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-laminated\\export\\registered-8.10d",
+      "bytes": 262208,
+      "sha256": "cc612c74cbcd2d2c2581c5251f8f7d0f20f3b94fdf05685a333fa9a24858a898"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-final\\export\\registered-0.10d",
+      "bytes": 1189568,
+      "sha256": "30bf43da732944d6f2c76ba5bcac623421911f6e5d6a1635c699b7b09b98cf0e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-final\\export\\registered-1.10d",
+      "bytes": 641088,
+      "sha256": "177f5f5c822df76bf5c504eafc23e204316376dd84adc2dac30a68bd1bd47c94"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-final\\export\\registered-2.10d",
+      "bytes": 548992,
+      "sha256": "385ca7ac328ffe2d6c16ddeb1e007a32a4486aaba08f73c21c934469b3e7c680"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-final\\export\\registered-3.10d",
+      "bytes": 498240,
+      "sha256": "e7de8dba4ed0fc6f4d85aca99c9227c7941cd3457a075ac53275696ed002c481"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-final\\export\\registered-4.10d",
+      "bytes": 313920,
+      "sha256": "fca954eecb43efa00ff123009268c8a048648e6dc02ef4863cb88cc61567f3af"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-final\\export\\registered-5.10d",
+      "bytes": 619648,
+      "sha256": "d34956582b69f6adb123eb2fe7abd40ddf258ad54d05e63832087228d53825fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-final\\export\\registered-6.10d",
+      "bytes": 656512,
+      "sha256": "54cbd999a5db120384fa65ba443bca5dcc21490d1eb0be8e36411be29188b928"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-final\\export\\registered-7.10d",
+      "bytes": 350784,
+      "sha256": "6eb08afa9f29020e2dc6578cc141cc648aeb4bbc3aea6d3f49a6b336a0e4066f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-final\\export\\registered-8.10d",
+      "bytes": 262208,
+      "sha256": "cc612c74cbcd2d2c2581c5251f8f7d0f20f3b94fdf05685a333fa9a24858a898"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts\\export\\registered-0.10d",
+      "bytes": 467392,
+      "sha256": "fba3c6a9ab9be8378d3f00a460ee4411478c5eb453551577353f0798d0ae1abd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts\\export\\registered-1.10d",
+      "bytes": 277376,
+      "sha256": "d1551bd29ab80f1b1315e37da04a3bdd0886b5aa6d143ffd3fe1746f66fbc551"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts\\export\\registered-2.10d",
+      "bytes": 277312,
+      "sha256": "034ec720cd47a2711c799a7556092196cf87d91addd554fca2146a99abda30fa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts\\export\\registered-3.10d",
+      "bytes": 277376,
+      "sha256": "e157b7d29fee8197d7bcb6d6de52905f27b3492d716fe474f6657a7013dde18d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts\\export\\registered-4.10d",
+      "bytes": 277312,
+      "sha256": "1f2b85ca61a0b466b40e14e4e9d059a7cf09ccbb97cc3a925c694f7cf1187deb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts\\export\\registered-5.10d",
+      "bytes": 287872,
+      "sha256": "3c439e00d24ab6586902cb88f0794f49867f8e4c5bb8e2a7514f1565145c1a55"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts\\export\\registered-6.10d",
+      "bytes": 324736,
+      "sha256": "924a25935c08ba8d8db73c4c66f2ca10aba79d568671f6cb1102da4edccee3f8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts\\export\\registered-7.10d",
+      "bytes": 350784,
+      "sha256": "585757311af5b6d3c8a35c4f07ac913959ef3e48f83bc5b904e05d0e9be98494"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts\\export\\registered-8.10d",
+      "bytes": 262208,
+      "sha256": "cc612c74cbcd2d2c2581c5251f8f7d0f20f3b94fdf05685a333fa9a24858a898"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-capillary-phases\\export\\capillary-section-source.10d",
+      "bytes": 262208,
+      "sha256": "cc612c74cbcd2d2c2581c5251f8f7d0f20f3b94fdf05685a333fa9a24858a898"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-capillary-laminated\\export\\capillary-section-source.10d",
+      "bytes": 262208,
+      "sha256": "cc612c74cbcd2d2c2581c5251f8f7d0f20f3b94fdf05685a333fa9a24858a898"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-capillary\\export\\capillary-section-source.10d",
+      "bytes": 262208,
+      "sha256": "cc612c74cbcd2d2c2581c5251f8f7d0f20f3b94fdf05685a333fa9a24858a898"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\inspection-offset-retina\\export\\retina-native-open-inspection.10d",
+      "bytes": 524480,
+      "sha256": "583044d04d10b887551f40173ab639bc7e21425de22322d988482fa1dd7f07c7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\inspection-offset-corti\\export\\corti-native-open-inspection.10d",
+      "bytes": 152768,
+      "sha256": "38d38a9a42d1f6fbfd17b3a99ccec8eba7b387480194e84491a8479324982a94"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\inspection-offset-bbb-node\\export\\bbb-node-native-open-inspection.10d",
+      "bytes": 169152,
+      "sha256": "ab030fdaf7f4721a47ec89bce8875991b118de9dc3811e6308e3a918627509fd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\adult-retinal-foveal-ten-layer-column-cochlear-organ-of-corti-scala-media-tectorial-hair-cells-and-blood-brain-barrier-myelinated-node-of-ranvier-skl2.10d",
+      "bytes": 1208704,
+      "sha256": "0d3ea5a600a1fd51480783d7bbb39fbc97579ac788a0bda584399c0521e5ce7e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\strict\\export\\regional-fields\\capillary-section-source.10d",
+      "bytes": 262208,
+      "sha256": "cc612c74cbcd2d2c2581c5251f8f7d0f20f3b94fdf05685a333fa9a24858a898"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\strict\\export\\regional-fields\\dissection-section-source.10d",
+      "bytes": 656512,
+      "sha256": "54cbd999a5db120384fa65ba443bca5dcc21490d1eb0be8e36411be29188b928"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\strict\\export\\regional-fields\\intact-section-source.10d",
+      "bytes": 619648,
+      "sha256": "d34956582b69f6adb123eb2fe7abd40ddf258ad54d05e63832087228d53825fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\strict\\export\\regional-fields\\media-section-source.10d",
+      "bytes": 585792,
+      "sha256": "13c18f2e4eb5b298f05a5e9c74e38d1b4a1756ea570c082b6bf5da65a04dadbe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\strict\\export\\regional-fields\\periaxonal-section-source.10d",
+      "bytes": 350784,
+      "sha256": "6eb08afa9f29020e2dc6578cc141cc648aeb4bbc3aea6d3f49a6b336a0e4066f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\strict\\export\\regional-fields\\tunnel-section-source.10d",
+      "bytes": 572288,
+      "sha256": "a8960a166d901aef4cf87c2cb7da2b988a788132d109946b06464c8a2ff12958"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\strict\\export\\regional-fields\\tympani-section-source.10d",
+      "bytes": 548992,
+      "sha256": "582feb8d05db924acda4c7d8584205e923ab21e7729b93c9b5b9e6d08b6ddf68"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\strict\\export\\regional-fields\\vestibuli-section-source.10d",
+      "bytes": 461376,
+      "sha256": "db0b9753d500b913d24b26be94c873bb7da14603afe9aeedf82ed2579a3c1bf9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\strict\\export\\opened-inspections\\bbb-node\\bbb-node-native-open-inspection.10d",
+      "bytes": 190400,
+      "sha256": "d37b4f7fd1b34464a64a41ff764579fe03198519dd7a249270b471d6fa873dec"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\strict\\export\\opened-inspections\\corti\\corti-native-open-inspection.10d",
+      "bytes": 152768,
+      "sha256": "38d38a9a42d1f6fbfd17b3a99ccec8eba7b387480194e84491a8479324982a94"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\strict\\export\\opened-inspections\\retina\\retina-native-open-inspection.10d",
+      "bytes": 525248,
+      "sha256": "fad96bfcbf3ebba611fa72d73093d7001cf9f6af1bcc18bf5075242649fe3da3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical\\export\\adult-retinal-foveal-ten-layer-column-cochlear-organ-of-corti-scala-media-tectorial-hair-cells-and-blood-brain-barrier-myelinated-node-of-ranvier-skl2.10d",
+      "bytes": 1189568,
+      "sha256": "590d881c2e9e7f76eb7c3f9c2c848a8dabc6d2a7ea9742c4aca143f382a1434b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical\\strict\\export\\adult-retinal-foveal-ten-layer-column-cochlear-organ-of-corti-scala-media-tectorial-hair-cells-and-blood-brain-barrier-myelinated-node-of-ranvier-skl2.10d",
+      "bytes": 1189568,
+      "sha256": "590d881c2e9e7f76eb7c3f9c2c848a8dabc6d2a7ea9742c4aca143f382a1434b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical\\strict\\export\\regional-fields\\capillary-section-source.10d",
+      "bytes": 262208,
+      "sha256": "cc612c74cbcd2d2c2581c5251f8f7d0f20f3b94fdf05685a333fa9a24858a898"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical\\strict\\export\\regional-fields\\dissection-section-source.10d",
+      "bytes": 656512,
+      "sha256": "54cbd999a5db120384fa65ba443bca5dcc21490d1eb0be8e36411be29188b928"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical\\strict\\export\\regional-fields\\intact-section-source.10d",
+      "bytes": 619648,
+      "sha256": "d34956582b69f6adb123eb2fe7abd40ddf258ad54d05e63832087228d53825fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical\\strict\\export\\regional-fields\\media-section-source.10d",
+      "bytes": 641088,
+      "sha256": "177f5f5c822df76bf5c504eafc23e204316376dd84adc2dac30a68bd1bd47c94"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical\\strict\\export\\regional-fields\\periaxonal-section-source.10d",
+      "bytes": 350784,
+      "sha256": "6eb08afa9f29020e2dc6578cc141cc648aeb4bbc3aea6d3f49a6b336a0e4066f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical\\strict\\export\\regional-fields\\tunnel-section-source.10d",
+      "bytes": 313920,
+      "sha256": "fca954eecb43efa00ff123009268c8a048648e6dc02ef4863cb88cc61567f3af"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical\\strict\\export\\regional-fields\\tympani-section-source.10d",
+      "bytes": 548992,
+      "sha256": "385ca7ac328ffe2d6c16ddeb1e007a32a4486aaba08f73c21c934469b3e7c680"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical\\strict\\export\\regional-fields\\vestibuli-section-source.10d",
+      "bytes": 498240,
+      "sha256": "e7de8dba4ed0fc6f4d85aca99c9227c7941cd3457a075ac53275696ed002c481"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical\\export\\regional-fields\\capillary-section-source.10d",
+      "bytes": 262208,
+      "sha256": "cc612c74cbcd2d2c2581c5251f8f7d0f20f3b94fdf05685a333fa9a24858a898"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical\\export\\regional-fields\\dissection-section-source.10d",
+      "bytes": 656512,
+      "sha256": "54cbd999a5db120384fa65ba443bca5dcc21490d1eb0be8e36411be29188b928"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical\\export\\regional-fields\\intact-section-source.10d",
+      "bytes": 619648,
+      "sha256": "d34956582b69f6adb123eb2fe7abd40ddf258ad54d05e63832087228d53825fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical\\export\\regional-fields\\media-section-source.10d",
+      "bytes": 641088,
+      "sha256": "177f5f5c822df76bf5c504eafc23e204316376dd84adc2dac30a68bd1bd47c94"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical\\export\\regional-fields\\periaxonal-section-source.10d",
+      "bytes": 350784,
+      "sha256": "6eb08afa9f29020e2dc6578cc141cc648aeb4bbc3aea6d3f49a6b336a0e4066f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical\\export\\regional-fields\\tunnel-section-source.10d",
+      "bytes": 313920,
+      "sha256": "fca954eecb43efa00ff123009268c8a048648e6dc02ef4863cb88cc61567f3af"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical\\export\\regional-fields\\tympani-section-source.10d",
+      "bytes": 548992,
+      "sha256": "385ca7ac328ffe2d6c16ddeb1e007a32a4486aaba08f73c21c934469b3e7c680"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical\\export\\regional-fields\\vestibuli-section-source.10d",
+      "bytes": 498240,
+      "sha256": "e7de8dba4ed0fc6f4d85aca99c9227c7941cd3457a075ac53275696ed002c481"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical\\adult-retinal-foveal-ten-layer-column-cochlear-organ-of-corti-scala-media-tectorial-hair-cells-and-blood-brain-barrier-myelinated-node-of-ranvier-skl2.q42",
+      "bytes": 12863,
+      "sha256": "ba1b0309777295c6053b1a2303d5a7d8d9eb3548b7f57f058d4904091619c2db"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical\\element.q42",
+      "bytes": 12863,
+      "sha256": "a576db04d2e6115b634f10ec79de3fe70ebcf75cb4ab7a2a46823743a8ace265"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\adult-retinal-foveal-ten-layer-column-cochlear-organ-of-corti-scala-media-tectorial-hair-cells-and-blood-brain-barrier-myelinated-node-of-ranvier-skl2.q42",
+      "bytes": 13043,
+      "sha256": "a07529ca9f02602a45a034ef67325c8a54cf29cf85ae58c6ff7aea5aee2820bf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\prior-apposed-wide-tunnel\\canonical-apposed\\element.q42",
+      "bytes": 12872,
+      "sha256": "2601e59a3684860d2eeea9563c53d91565711ff84f89bde252657fc4fb75399a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\prior-apposed-pre-ontology-extension\\canonical-apposed\\element.q42",
+      "bytes": 12870,
+      "sha256": "e0fa9fea1d2d29808e4b4d75bd5bc4df792007cf55200b9ecb5a601cee66620e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\export\\adult-retinal-foveal-ten-layer-column-cochlear-organ-of-corti-scala-media-tectorial-hair-cells-and-blood-brain-barrier-myelinated-node-of-ranvier-skl2.q42",
+      "bytes": 13043,
+      "sha256": "a07529ca9f02602a45a034ef67325c8a54cf29cf85ae58c6ff7aea5aee2820bf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\strict\\export\\element.q42",
+      "bytes": 13043,
+      "sha256": "c8f48642c685cea7a12ce0f0df371b82bd6c11e18f2c43783f81c1e2b2fea35f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical\\export\\adult-retinal-foveal-ten-layer-column-cochlear-organ-of-corti-scala-media-tectorial-hair-cells-and-blood-brain-barrier-myelinated-node-of-ranvier-skl2.q42",
+      "bytes": 12863,
+      "sha256": "ba1b0309777295c6053b1a2303d5a7d8d9eb3548b7f57f058d4904091619c2db"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical\\export\\element.q42",
+      "bytes": 12863,
+      "sha256": "a576db04d2e6115b634f10ec79de3fe70ebcf75cb4ab7a2a46823743a8ace265"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical\\strict\\export\\adult-retinal-foveal-ten-layer-column-cochlear-organ-of-corti-scala-media-tectorial-hair-cells-and-blood-brain-barrier-myelinated-node-of-ranvier-skl2.q42",
+      "bytes": 12863,
+      "sha256": "ba1b0309777295c6053b1a2303d5a7d8d9eb3548b7f57f058d4904091619c2db"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical\\strict\\export\\element.q42",
+      "bytes": 12863,
+      "sha256": "a576db04d2e6115b634f10ec79de3fe70ebcf75cb4ab7a2a46823743a8ace265"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\prior-apposed-wide-tunnel\\native-release-cuts-apposed\\export\\controls\\coronal-organ-of-corti-three-scalae-and-tunnel.json",
+      "bytes": 1469,
+      "sha256": "13e558511c782d497d8c47b4e6b051fefed357703a84df2e7a377faecb4a4529"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\prior-apposed-wide-tunnel\\native-release-cuts-apposed\\export\\sections\\coronal-scala-media-endolymph.json",
+      "bytes": 1475,
+      "sha256": "0a235146af679a89a336c0c9977248cdae65dffbc52c593d7e2c06c46662218d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\prior-apposed-wide-tunnel\\native-release-cuts-apposed\\export\\sections\\coronal-scala-tympani-perilymph.json",
+      "bytes": 1486,
+      "sha256": "fae7e8e291f25dca1c0185660e59dd5dfdfee2f517f8b84f48d3b3e576c62e86"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\prior-apposed-wide-tunnel\\native-release-cuts-apposed\\export\\sections\\coronal-scala-vestibuli-perilymph.json",
+      "bytes": 1455,
+      "sha256": "2408ca0dcda180d1a73d04b4ad7b99163fa35fa9491fcc10a74cbe0333b08709"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\prior-apposed-wide-tunnel\\native-release-cuts-apposed\\export\\sections\\coronal-tunnel-of-corti-cortilymph.json",
+      "bytes": 1454,
+      "sha256": "7f83e5e4d649f5fb8c368fc83e586c6550aa4f258abdc6d0e11f33ea4d63d2f0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\prior-apposed-pre-ontology-extension\\native-release-cuts-apposed\\export\\controls\\coronal-organ-of-corti-three-scalae-and-tunnel.json",
+      "bytes": 1469,
+      "sha256": "13e558511c782d497d8c47b4e6b051fefed357703a84df2e7a377faecb4a4529"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\prior-apposed-pre-ontology-extension\\native-release-cuts-apposed\\export\\sections\\coronal-scala-media-endolymph.json",
+      "bytes": 1475,
+      "sha256": "0a235146af679a89a336c0c9977248cdae65dffbc52c593d7e2c06c46662218d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\prior-apposed-pre-ontology-extension\\native-release-cuts-apposed\\export\\sections\\coronal-scala-tympani-perilymph.json",
+      "bytes": 1486,
+      "sha256": "fae7e8e291f25dca1c0185660e59dd5dfdfee2f517f8b84f48d3b3e576c62e86"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\prior-apposed-pre-ontology-extension\\native-release-cuts-apposed\\export\\sections\\coronal-scala-vestibuli-perilymph.json",
+      "bytes": 1455,
+      "sha256": "2408ca0dcda180d1a73d04b4ad7b99163fa35fa9491fcc10a74cbe0333b08709"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\prior-apposed-pre-ontology-extension\\native-release-cuts-apposed\\export\\sections\\coronal-tunnel-of-corti-cortilymph.json",
+      "bytes": 1456,
+      "sha256": "49f8e83360135a7df63d3ed33fa81f673963b993a844da8d7b256efc97fc1613"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-release-cuts\\export\\controls\\coronal-organ-of-corti-three-scalae-and-tunnel.json",
+      "bytes": 1468,
+      "sha256": "006450363799b31b31ac183693c67d4c6ee800730572a39bda551f6d544ca7ca"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-release-cuts\\export\\sections\\coronal-scala-media-endolymph.json",
+      "bytes": 1475,
+      "sha256": "005cc8f945df1768bb3deb8543d1bde47b171a3443e1a1f489ae34d72045bc77"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-release-cuts\\export\\sections\\coronal-scala-tympani-perilymph.json",
+      "bytes": 1486,
+      "sha256": "8cc5779640887c54305ceb6901129dbb8a28fc5eefdeb5f18e120aa76899fc2c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-release-cuts\\export\\sections\\coronal-scala-vestibuli-perilymph.json",
+      "bytes": 1455,
+      "sha256": "65b56976cdf7affb3f973395195dc72970c6fc5739bd32850cde28995ab5b556"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-release-cuts\\export\\sections\\coronal-tunnel-of-corti-cortilymph.json",
+      "bytes": 1455,
+      "sha256": "1d9c758b0e9a4284a655d6c00d410319cf28054d316210af505a06ab3b1cbe05"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-phases-replay\\export\\controls\\coronal-organ-of-corti-three-scalae-and-tunnel.json",
+      "bytes": 1468,
+      "sha256": "41f746a8392a6c22345dfc88bd3029302ba5f076194bdb30f3774ac694638c0d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-phases-replay\\export\\sections\\coronal-scala-media-endolymph.json",
+      "bytes": 1475,
+      "sha256": "005cc8f945df1768bb3deb8543d1bde47b171a3443e1a1f489ae34d72045bc77"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-phases-replay\\export\\sections\\coronal-scala-tympani-perilymph.json",
+      "bytes": 1486,
+      "sha256": "8cc5779640887c54305ceb6901129dbb8a28fc5eefdeb5f18e120aa76899fc2c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-phases-replay\\export\\sections\\coronal-scala-vestibuli-perilymph.json",
+      "bytes": 1455,
+      "sha256": "65b56976cdf7affb3f973395195dc72970c6fc5739bd32850cde28995ab5b556"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-phases-replay\\export\\sections\\coronal-tunnel-of-corti-cortilymph.json",
+      "bytes": 1455,
+      "sha256": "1d9c758b0e9a4284a655d6c00d410319cf28054d316210af505a06ab3b1cbe05"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-laminated\\export\\controls\\coronal-organ-of-corti-three-scalae-and-tunnel.json",
+      "bytes": 1468,
+      "sha256": "1f78edb5c723bc2490a7ff1e3bf342a3a955c6d4afe7c419df58f58ad3be6c33"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-laminated\\export\\sections\\coronal-scala-media-endolymph.json",
+      "bytes": 1475,
+      "sha256": "72650baa5a2d256385c81495940bc5ad214fe063328b8eee5504cb2fbe200645"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-laminated\\export\\sections\\coronal-scala-tympani-perilymph.json",
+      "bytes": 1454,
+      "sha256": "837357d0703ee870b264a8b72b26cc25ff6036e86a5b0a68fed9fb0bae9db0e2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-laminated\\export\\sections\\coronal-scala-vestibuli-perilymph.json",
+      "bytes": 1455,
+      "sha256": "65b56976cdf7affb3f973395195dc72970c6fc5739bd32850cde28995ab5b556"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-laminated\\export\\sections\\coronal-tunnel-of-corti-cortilymph.json",
+      "bytes": 1455,
+      "sha256": "3793d0a5e15266fd5222f344bb88a56be4d034aa5e6c2629eaf69452ee32d339"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-final\\export\\controls\\coronal-organ-of-corti-three-scalae-and-tunnel.json",
+      "bytes": 1468,
+      "sha256": "e99d358c962260a7d03a2e2b138134bddc10201cf2d3eb91f7b2dc9b173a2c09"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-final\\export\\sections\\coronal-scala-media-endolymph.json",
+      "bytes": 1475,
+      "sha256": "005cc8f945df1768bb3deb8543d1bde47b171a3443e1a1f489ae34d72045bc77"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-final\\export\\sections\\coronal-scala-tympani-perilymph.json",
+      "bytes": 1486,
+      "sha256": "8cc5779640887c54305ceb6901129dbb8a28fc5eefdeb5f18e120aa76899fc2c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-final\\export\\sections\\coronal-scala-vestibuli-perilymph.json",
+      "bytes": 1455,
+      "sha256": "65b56976cdf7affb3f973395195dc72970c6fc5739bd32850cde28995ab5b556"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts-final\\export\\sections\\coronal-tunnel-of-corti-cortilymph.json",
+      "bytes": 1455,
+      "sha256": "1d9c758b0e9a4284a655d6c00d410319cf28054d316210af505a06ab3b1cbe05"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts\\export\\controls\\coronal-organ-of-corti-three-scalae-and-tunnel.json",
+      "bytes": 1468,
+      "sha256": "ff4d09477628d04af14839de1c5bdbbc66153c569bd12ccad2963a31d0ec3a30"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts\\export\\sections\\coronal-scala-media-endolymph.json",
+      "bytes": 1474,
+      "sha256": "b27102b850344bbbacacfb48184a8443d08fedd1d239c988eef8b6fe8c1fe0a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts\\export\\sections\\coronal-scala-tympani-perilymph.json",
+      "bytes": 1090,
+      "sha256": "d4bbee57002416844c7333d7164912a8a37956363882a28c2afaec8f12466451"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts\\export\\sections\\coronal-scala-vestibuli-perilymph.json",
+      "bytes": 1091,
+      "sha256": "0575030e151b93e41d9dd261147c0bff42a9a13751cf7bd648d4273572f55289"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\native-cuts\\export\\sections\\coronal-tunnel-of-corti-cortilymph.json",
+      "bytes": 1453,
+      "sha256": "4bb0c7a3f278148b424bfd7593cb1d7a104b7d58f4dc7361375f1cd85582e92d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\strict\\export\\controls\\coronal-organ-of-corti-three-scalae-and-tunnel.json",
+      "bytes": 1469,
+      "sha256": "dde314efec784fe0f498b25aad09668602cd8419cd24fcc02621c87fcb384340"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\strict\\export\\sections\\coronal-scala-media-endolymph.json",
+      "bytes": 1475,
+      "sha256": "0a235146af679a89a336c0c9977248cdae65dffbc52c593d7e2c06c46662218d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\strict\\export\\sections\\coronal-scala-tympani-perilymph.json",
+      "bytes": 1486,
+      "sha256": "fae7e8e291f25dca1c0185660e59dd5dfdfee2f517f8b84f48d3b3e576c62e86"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\strict\\export\\sections\\coronal-scala-vestibuli-perilymph.json",
+      "bytes": 1455,
+      "sha256": "2408ca0dcda180d1a73d04b4ad7b99163fa35fa9491fcc10a74cbe0333b08709"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical-apposed\\strict\\export\\sections\\coronal-tunnel-of-corti-cortilymph.json",
+      "bytes": 1456,
+      "sha256": "49f8e83360135a7df63d3ed33fa81f673963b993a844da8d7b256efc97fc1613"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical\\strict\\export\\controls\\coronal-organ-of-corti-three-scalae-and-tunnel.json",
+      "bytes": 1468,
+      "sha256": "006450363799b31b31ac183693c67d4c6ee800730572a39bda551f6d544ca7ca"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical\\strict\\export\\sections\\coronal-scala-media-endolymph.json",
+      "bytes": 1475,
+      "sha256": "005cc8f945df1768bb3deb8543d1bde47b171a3443e1a1f489ae34d72045bc77"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical\\strict\\export\\sections\\coronal-scala-tympani-perilymph.json",
+      "bytes": 1486,
+      "sha256": "8cc5779640887c54305ceb6901129dbb8a28fc5eefdeb5f18e120aa76899fc2c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical\\strict\\export\\sections\\coronal-scala-vestibuli-perilymph.json",
+      "bytes": 1455,
+      "sha256": "65b56976cdf7affb3f973395195dc72970c6fc5739bd32850cde28995ab5b556"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical\\strict\\export\\sections\\coronal-tunnel-of-corti-cortilymph.json",
+      "bytes": 1455,
+      "sha256": "1d9c758b0e9a4284a655d6c00d410319cf28054d316210af505a06ab3b1cbe05"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical\\export\\controls\\coronal-organ-of-corti-three-scalae-and-tunnel.json",
+      "bytes": 1468,
+      "sha256": "006450363799b31b31ac183693c67d4c6ee800730572a39bda551f6d544ca7ca"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical\\export\\sections\\coronal-scala-media-endolymph.json",
+      "bytes": 1475,
+      "sha256": "005cc8f945df1768bb3deb8543d1bde47b171a3443e1a1f489ae34d72045bc77"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical\\export\\sections\\coronal-scala-tympani-perilymph.json",
+      "bytes": 1486,
+      "sha256": "8cc5779640887c54305ceb6901129dbb8a28fc5eefdeb5f18e120aa76899fc2c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical\\export\\sections\\coronal-scala-vestibuli-perilymph.json",
+      "bytes": 1455,
+      "sha256": "65b56976cdf7affb3f973395195dc72970c6fc5739bd32850cde28995ab5b556"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\tissue-neurosensory-retina-corti-r3\\canonical\\export\\sections\\coronal-tunnel-of-corti-cortilymph.json",
+      "bytes": 1455,
+      "sha256": "1d9c758b0e9a4284a655d6c00d410319cf28054d316210af505a06ab3b1cbe05"
+    }
+  ],
+  "mismatches": [],
+  "verdict": "MATCH",
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+}
